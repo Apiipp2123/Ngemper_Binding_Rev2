@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Ngemper">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".S01OnboardingActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".S02MasukAkunActivity" android:exported="false" />
+        <activity android:name=".S03VerifikasiOtpActivity" android:exported="false" />
+        <activity android:name=".S04BiodataProfilActivity" android:exported="false" />
+        <activity android:name=".S05UnggahKtmActivity" android:exported="false" />
+        <activity android:name=".S06StatusVerifikasiActivity" android:exported="false" />
+        <activity android:name=".S07BerandaPenumpangActivity" android:exported="false" />
+        <activity android:name=".S08BerandaPengemudiActivity" android:exported="false" />
+        <activity android:name=".S09PilihLokasiPetaActivity" android:exported="false" />
+        <activity android:name=".S10CariTebenganActivity" android:exported="false" />
+        <activity android:name=".S11HasilTebenganActivity" android:exported="false" />
+        <activity android:name=".S12DetailTebenganActivity" android:exported="false" />
+        <activity android:name=".S13KonfirmasiPesananActivity" android:exported="false" />
+        <activity android:name=".S14PesananSayaActivity" android:exported="false" />
+        <activity android:name=".S15StatusPesananActivity" android:exported="false" />
+        <activity android:name=".S16PembatalanPesananActivity" android:exported="false" />
+        <activity android:name=".S17TawarkanTebenganActivity" android:exported="false" />
+        <activity android:name=".S18KelolaTawaranActivity" android:exported="false" />
+        <activity android:name=".S19PermintaanMasukActivity" android:exported="false" />
+        <activity android:name=".S20KelolaKendaraanActivity" android:exported="false" />
+        <activity android:name=".S21NotifikasiActivity" android:exported="false" />
+        <activity android:name=".S22RiwayatPerjalananActivity" android:exported="false" />
+        <activity android:name=".S23ProfilMahasiswaActivity" android:exported="false" />
+        <activity android:name=".S24KesalahanOfflineActivity" android:exported="false" />
+    </application>
+
+</manifest>
