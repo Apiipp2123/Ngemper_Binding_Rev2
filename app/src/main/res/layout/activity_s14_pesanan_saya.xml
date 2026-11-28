@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_tab" />
+    <include android:id="@+id/headerTab" layout="@layout/layout_header_tab" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -107,7 +107,7 @@
                         android:background="@drawable/bg_pill_active"
                         android:paddingHorizontal="10dp"
                         android:paddingVertical="4dp"
-                        android:text="● Driver Menuju Titik Temu"
+                        android:text="â— Driver Menuju Titik Temu"
                         android:textColor="@color/status_active_text"
                         android:textSize="11sp"
                         android:textStyle="bold" />
@@ -137,7 +137,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="🟢 Depan Minimarket Asrama Putra"
+                        android:text="ðŸŸ¢ Depan Minimarket Asrama Putra"
                         android:textColor="@color/on_surface"
                         android:textSize="13sp"
                         android:textStyle="bold" />
@@ -146,7 +146,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="6dp"
-                        android:text="📍 Kampus ITATS Sukolilo (Gerbang Utama)"
+                        android:text="ðŸ“ Kampus ITATS Sukolilo (Gerbang Utama)"
                         android:textColor="@color/primary_container"
                         android:textSize="13sp"
                         android:textStyle="bold" />
@@ -168,7 +168,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Ahmad Fauzi ✓"
+                            android:text="Ahmad Fauzi âœ“"
                             android:textColor="@color/on_surface"
                             android:textSize="15sp"
                             android:textStyle="bold" />
@@ -176,7 +176,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Teknik Mesin '22 • ★ 4.9 • Vario Hitam (L 4920 ZX)"
+                            android:text="Teknik Mesin '22 â€¢ â˜… 4.9 â€¢ Vario Hitam (L 4920 ZX)"
                             android:textColor="@color/on_surface_variant"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -216,7 +216,7 @@
                         android:layout_marginStart="6dp"
                         android:layout_weight="1"
                         android:background="@drawable/bg_btn_primary"
-                        android:text="Pantau Status →"
+                        android:text="Pantau Status â†’"
                         android:textAllCaps="false"
                         android:textColor="@color/on_primary"
                         android:textSize="13sp"
@@ -226,5 +226,5 @@
         </LinearLayout>
     </ScrollView>
 
-    <include layout="@layout/layout_bottom_nav" />
+    <include android:id="@+id/bottomNav" layout="@layout/layout_bottom_nav" />
 </LinearLayout>

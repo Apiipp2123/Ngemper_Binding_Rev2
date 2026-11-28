@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_stack" />
+    <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -35,7 +35,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:gravity="center"
-                    android:text="✓ 1. Profil"
+                    android:text="âœ“ 1. Profil"
                     android:textColor="@color/status_active"
                     android:textSize="12sp"
                     android:textStyle="bold" />
@@ -46,7 +46,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:gravity="center"
-                    android:text="✓ 2. KTM ITATS"
+                    android:text="âœ“ 2. KTM ITATS"
                     android:textColor="@color/status_active"
                     android:textSize="12sp"
                     android:textStyle="bold" />
@@ -56,7 +56,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:gravity="center"
-                    android:text="● 3. Validasi"
+                    android:text="â— 3. Validasi"
                     android:textColor="@color/status_waiting"
                     android:textSize="12sp"
                     android:textStyle="bold" />
@@ -78,7 +78,7 @@
                     android:background="@drawable/bg_pill_waiting"
                     android:paddingHorizontal="14dp"
                     android:paddingVertical="6dp"
-                    android:text="⏳ Menunggu Validasi • S06"
+                    android:text="â³ Menunggu Validasi â€¢ S06"
                     android:textColor="@color/status_waiting_text"
                     android:textSize="12sp"
                     android:textStyle="bold" />
@@ -125,7 +125,7 @@
                         android:layout_marginTop="8dp"
                         android:background="@drawable/bg_card_white"
                         android:padding="10dp"
-                        android:text="👁️ Melihat daftar rute tebengan kampus — DAPAT DIAKSES"
+                        android:text="ðŸ‘ï¸ Melihat daftar rute tebengan kampus â€” DAPAT DIAKSES"
                         android:textColor="@color/status_active"
                         android:textSize="12sp"
                         android:textStyle="bold" />
@@ -136,7 +136,7 @@
                         android:layout_marginTop="6dp"
                         android:background="@drawable/bg_card_white"
                         android:padding="10dp"
-                        android:text="🔒 Memesan kursi tebengan (Penumpang) — TERKUNCI"
+                        android:text="ðŸ”’ Memesan kursi tebengan (Penumpang) â€” TERKUNCI"
                         android:textColor="@color/on_surface_variant"
                         android:textSize="12sp" />
 
@@ -146,7 +146,7 @@
                         android:layout_marginTop="6dp"
                         android:background="@drawable/bg_card_white"
                         android:padding="10dp"
-                        android:text="🔒 Membuka rute tebengan (Pengemudi) — TERKUNCI"
+                        android:text="ðŸ”’ Membuka rute tebengan (Pengemudi) â€” TERKUNCI"
                         android:textColor="@color/on_surface_variant"
                         android:textSize="12sp" />
                 </LinearLayout>
@@ -171,7 +171,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="NIM: 06.2023.1.07452 • S1 Teknik Informatika"
+                        android:text="NIM: 06.2023.1.07452 â€¢ S1 Teknik Informatika"
                         android:textColor="@color/on_surface_variant"
                         android:textSize="12sp" />
                 </LinearLayout>

@@ -2,32 +2,36 @@ package com.example.ngemper
 
 import android.content.Intent
 import android.os.Bundle
-import android.view.View
+import com.example.ngemper.databinding.ActivityS23ProfilMahasiswaBinding
 
 class S23ProfilMahasiswaActivity : BaseNgemperActivity() {
+
+    private lateinit var binding: ActivityS23ProfilMahasiswaBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_s23_profil_mahasiswa)
-        setupInsets()
-        setupTabHeader(isDriverMode = false)
-        setupBottomNav(R.id.navProfil)
+        binding = ActivityS23ProfilMahasiswaBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setupInsets(binding.main)
+        setupTabHeader(binding.headerTab, isDriverMode = false)
+        setupBottomNav(binding.bottomNav, R.id.navProfil)
 
-        findViewById<View>(R.id.btnLihatKtm).setOnClickListener {
+        binding.btnLihatKtm.setOnClickListener {
             startActivity(Intent(this, S05UnggahKtmActivity::class.java))
         }
-        findViewById<View>(R.id.cardMenuKendaraan).setOnClickListener {
+        binding.cardMenuKendaraan.setOnClickListener {
             startActivity(Intent(this, S20KelolaKendaraanActivity::class.java))
         }
-        findViewById<View>(R.id.menuKeamanan).setOnClickListener {
+        binding.menuKeamanan.setOnClickListener {
             startActivity(Intent(this, S03VerifikasiOtpActivity::class.java))
         }
-        findViewById<View>(R.id.menuRiwayat).setOnClickListener {
+        binding.menuRiwayat.setOnClickListener {
             startActivity(Intent(this, S22RiwayatPerjalananActivity::class.java))
         }
-        findViewById<View>(R.id.menuBantuanOffline).setOnClickListener {
+        binding.menuBantuanOffline.setOnClickListener {
             startActivity(Intent(this, S24KesalahanOfflineActivity::class.java))
         }
-        findViewById<View>(R.id.btnKeluarAkun).setOnClickListener {
+        binding.btnKeluarAkun.setOnClickListener {
             startActivity(Intent(this, S01OnboardingActivity::class.java))
         }
     }

@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_tab" />
+    <include android:id="@+id/headerTab" layout="@layout/layout_header_tab" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -33,7 +33,7 @@
                     android:background="@drawable/bg_pill_gold"
                     android:paddingHorizontal="12dp"
                     android:paddingVertical="5dp"
-                    android:text="● Mode Pengemudi Aktif"
+                    android:text="â— Mode Pengemudi Aktif"
                     android:textColor="@color/on_secondary_fixed"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -72,7 +72,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Honda Vario 160 • L 4582 BC"
+                        android:text="Honda Vario 160 â€¢ L 4582 BC"
                         android:textColor="@color/on_surface"
                         android:textSize="15sp"
                         android:textStyle="bold" />
@@ -81,7 +81,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
-                        android:text="✓ Terverifikasi KTM &amp; STNK Kampus"
+                        android:text="âœ“ Terverifikasi KTM &amp; STNK Kampus"
                         android:textColor="@color/status_active"
                         android:textSize="12sp"
                         android:textStyle="bold" />
@@ -120,7 +120,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="● TAWARAN BERJALAN"
+                        android:text="â— TAWARAN BERJALAN"
                         android:textColor="@color/status_active"
                         android:textSize="11sp"
                         android:textStyle="bold" />
@@ -141,7 +141,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:text="Hari Ini • Berangkat 07.45 WIB"
+                    android:text="Hari Ini â€¢ Berangkat 07.45 WIB"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp" />
 
@@ -156,7 +156,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="🟢 Rungkut Asri Timur IV"
+                        android:text="ðŸŸ¢ Rungkut Asri Timur IV"
                         android:textColor="@color/on_surface"
                         android:textSize="13sp"
                         android:textStyle="bold" />
@@ -165,7 +165,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
-                        android:text="📍 Gerbang Utama ITATS (±18 mnt via Merr)"
+                        android:text="ðŸ“ Gerbang Utama ITATS (Â±18 mnt via Merr)"
                         android:textColor="@color/primary_container"
                         android:textSize="13sp"
                         android:textStyle="bold" />
@@ -194,7 +194,7 @@
                         android:background="@drawable/bg_pill_primary"
                         android:paddingHorizontal="12dp"
                         android:paddingVertical="5dp"
-                        android:text="Kelola →"
+                        android:text="Kelola â†’"
                         android:textColor="@color/on_primary"
                         android:textSize="11sp"
                         android:textStyle="bold" />
@@ -238,7 +238,7 @@
                     android:id="@+id/tvLihatPermintaan"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Lihat Semua →"
+                    android:text="Lihat Semua â†’"
                     android:textColor="@color/primary_container"
                     android:textSize="12sp"
                     android:textStyle="bold" />
@@ -269,7 +269,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Dinda Larasati ✓"
+                            android:text="Dinda Larasati âœ“"
                             android:textColor="@color/on_surface"
                             android:textSize="15sp"
                             android:textStyle="bold" />
@@ -277,7 +277,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Teknik Sipil '23 • ★ 4.9 (24 nebeng)"
+                            android:text="Teknik Sipil '23 â€¢ â˜… 4.9 (24 nebeng)"
                             android:textColor="@color/on_surface_variant"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -297,7 +297,7 @@
                     android:layout_marginTop="8dp"
                     android:background="@drawable/bg_card_soft"
                     android:padding="8dp"
-                    android:text="📍 Alfamart Merr Rungkut (+300m)\n&quot;Nunggu di depan teras Alfamart pakai jaket jeans biru kak&quot;"
+                    android:text="ðŸ“ Alfamart Merr Rungkut (+300m)\n&quot;Nunggu di depan teras Alfamart pakai jaket jeans biru kak&quot;"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -317,5 +317,5 @@
         </LinearLayout>
     </ScrollView>
 
-    <include layout="@layout/layout_bottom_nav" />
+    <include android:id="@+id/bottomNav" layout="@layout/layout_bottom_nav" />
 </LinearLayout>

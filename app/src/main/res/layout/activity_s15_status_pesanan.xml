@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_stack" />
+    <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -38,7 +38,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="● TEBENGAN AKTIF"
+                        android:text="â— TEBENGAN AKTIF"
                         android:textColor="@color/status_accepted"
                         android:textSize="12sp"
                         android:textStyle="bold" />
@@ -63,7 +63,7 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:gravity="center"
-                        android:text="✓\nMenunggu"
+                        android:text="âœ“\nMenunggu"
                         android:textColor="@color/primary_container"
                         android:textSize="11sp"
                         android:textStyle="bold" />
@@ -73,7 +73,7 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:gravity="center"
-                        android:text="●\nDiterima"
+                        android:text="â—\nDiterima"
                         android:textColor="@color/status_accepted"
                         android:textSize="11sp"
                         android:textStyle="bold" />
@@ -83,7 +83,7 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:gravity="center"
-                        android:text="○\nBerjalan"
+                        android:text="â—‹\nBerjalan"
                         android:textColor="@color/outline"
                         android:textSize="11sp" />
 
@@ -92,7 +92,7 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:gravity="center"
-                        android:text="○\nSelesai"
+                        android:text="â—‹\nSelesai"
                         android:textColor="@color/outline"
                         android:textSize="11sp" />
                 </LinearLayout>
@@ -148,7 +148,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:text="Ahmad Fauzi ✓"
+                    android:text="Ahmad Fauzi âœ“"
                     android:textColor="@color/on_surface"
                     android:textSize="17sp"
                     android:textStyle="bold" />
@@ -156,7 +156,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Teknik Mesin '21 • Honda Vario 160 • ★ 4.9 • 0812-3456-xxxx"
+                    android:text="Teknik Mesin '21 â€¢ Honda Vario 160 â€¢ â˜… 4.9 â€¢ 0812-3456-xxxx"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -182,7 +182,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:text="🟢 Titik Jemput: Halte Rungkut (07.45 WIB)"
+                    android:text="ðŸŸ¢ Titik Jemput: Halte Rungkut (07.45 WIB)"
                     android:textColor="@color/on_surface"
                     android:textSize="13sp"
                     android:textStyle="bold" />
@@ -191,7 +191,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="6dp"
-                    android:text="📍 Tujuan Akhir: Kampus ITATS Surabaya (Gedung Rektorat)"
+                    android:text="ðŸ“ Tujuan Akhir: Kampus ITATS Surabaya (Gedung Rektorat)"
                     android:textColor="@color/primary_container"
                     android:textSize="13sp"
                     android:textStyle="bold" />
@@ -231,7 +231,7 @@
                 android:layout_height="50dp"
                 android:layout_marginTop="16dp"
                 android:background="@drawable/bg_btn_danger_soft"
-                android:text="✕ Batalkan Tebengan Ini"
+                android:text="âœ• Batalkan Tebengan Ini"
                 android:textAllCaps="false"
                 android:textColor="@color/error"
                 android:textSize="14sp"

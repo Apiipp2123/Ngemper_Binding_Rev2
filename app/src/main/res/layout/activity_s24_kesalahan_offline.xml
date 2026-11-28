@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_stack" />
+    <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -95,7 +95,7 @@
                     android:background="@drawable/bg_pill_waiting"
                     android:paddingHorizontal="12dp"
                     android:paddingVertical="5dp"
-                    android:text="⚡ Mode Offline Aktif • S24"
+                    android:text="âš¡ Mode Offline Aktif â€¢ S24"
                     android:textColor="@color/status_waiting_text"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -138,7 +138,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="✓ Pesanan Aktifmu Tersimpan"
+                        android:text="âœ“ Pesanan Aktifmu Tersimpan"
                         android:textColor="@color/primary_container"
                         android:textSize="13sp"
                         android:textStyle="bold" />
@@ -167,7 +167,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Honda Vario 160 • L 4521 IT"
+                    android:text="Honda Vario 160 â€¢ L 4521 IT"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp" />
 
@@ -177,7 +177,7 @@
                     android:layout_marginTop="8dp"
                     android:background="@drawable/bg_card_soft"
                     android:padding="10dp"
-                    android:text="📍 Jemput: Halte Merr Klampis (07:45 WIB)\n🎓 Tujuan: Gerbang Utama ITATS Surabaya"
+                    android:text="ðŸ“ Jemput: Halte Merr Klampis (07:45 WIB)\nðŸŽ“ Tujuan: Gerbang Utama ITATS Surabaya"
                     android:textColor="@color/on_surface"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -189,7 +189,7 @@
                 android:layout_height="52dp"
                 android:layout_marginTop="16dp"
                 android:background="@drawable/bg_btn_primary"
-                android:text="↻ Coba Hubungkan Kembali"
+                android:text="â†» Coba Hubungkan Kembali"
                 android:textAllCaps="false"
                 android:textColor="@color/on_primary"
                 android:textSize="15sp"
@@ -201,7 +201,7 @@
                 android:layout_height="48dp"
                 android:layout_marginTop="8dp"
                 android:background="@drawable/bg_card_container"
-                android:text="🧾 Buka Data Pesanan Tersimpan (Offline)"
+                android:text="ðŸ§¾ Buka Data Pesanan Tersimpan (Offline)"
                 android:textAllCaps="false"
                 android:textColor="@color/primary_container"
                 android:textSize="13sp"

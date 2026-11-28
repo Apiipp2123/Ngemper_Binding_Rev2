@@ -2,19 +2,23 @@ package com.example.ngemper
 
 import android.content.Intent
 import android.os.Bundle
-import android.view.View
+import com.example.ngemper.databinding.ActivityS17TawarkanTebenganBinding
 
 class S17TawarkanTebenganActivity : BaseNgemperActivity() {
+
+    private lateinit var binding: ActivityS17TawarkanTebenganBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_s17_tawarkan_tebengan)
-        setupInsets()
-        setupStackHeader("Tawarkan Tebengan")
+        binding = ActivityS17TawarkanTebenganBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setupInsets(binding.main)
+        setupStackHeader(binding.headerStack, "Tawarkan Tebengan")
 
-        findViewById<View>(R.id.btnUbahRutePeta).setOnClickListener {
+        binding.btnUbahRutePeta.setOnClickListener {
             startActivity(Intent(this, S09PilihLokasiPetaActivity::class.java))
         }
-        findViewById<View>(R.id.btnPublikasikanTawaran).setOnClickListener {
+        binding.btnPublikasikanTawaran.setOnClickListener {
             startActivity(Intent(this, S18KelolaTawaranActivity::class.java))
         }
     }

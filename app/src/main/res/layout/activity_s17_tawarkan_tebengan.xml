@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_stack" />
+    <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -33,7 +33,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:gravity="center"
-                    android:text="✓ Rute"
+                    android:text="âœ“ Rute"
                     android:textColor="@color/status_completed"
                     android:textSize="12sp"
                     android:textStyle="bold" />
@@ -43,7 +43,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:gravity="center"
-                    android:text="● Jadwal &amp; Armada"
+                    android:text="â— Jadwal &amp; Armada"
                     android:textColor="@color/primary_container"
                     android:textSize="12sp"
                     android:textStyle="bold" />
@@ -53,7 +53,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:gravity="center"
-                    android:text="○ Patungan"
+                    android:text="â—‹ Patungan"
                     android:textColor="@color/outline"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -87,7 +87,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
-                        android:text="📍 Kebraon → Kampus ITATS Sukolilo"
+                        android:text="ðŸ“ Kebraon â†’ Kampus ITATS Sukolilo"
                         android:textColor="@color/primary_container"
                         android:textSize="14sp"
                         android:textStyle="bold" />
@@ -131,7 +131,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
                         android:checked="true"
-                        android:text="Honda Vario 160 (L 4582 BC) • 1 Kursi Kosong"
+                        android:text="Honda Vario 160 (L 4582 BC) â€¢ 1 Kursi Kosong"
                         android:textColor="@color/on_surface"
                         android:textSize="13sp"
                         android:textStyle="bold" />
@@ -139,7 +139,7 @@
                     <RadioButton
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:text="Honda Brio Satya (L 1902 AB) • 3 Kursi Kosong"
+                        android:text="Honda Brio Satya (L 1902 AB) â€¢ 3 Kursi Kosong"
                         android:textColor="@color/on_surface"
                         android:textSize="13sp" />
                 </RadioGroup>
@@ -286,7 +286,7 @@
                 android:layout_height="52dp"
                 android:layout_marginTop="18dp"
                 android:background="@drawable/bg_btn_primary"
-                android:text="Lanjut ke Ringkasan &amp; Publikasikan →"
+                android:text="Lanjut ke Ringkasan &amp; Publikasikan â†’"
                 android:textAllCaps="false"
                 android:textColor="@color/on_primary"
                 android:textSize="15sp"

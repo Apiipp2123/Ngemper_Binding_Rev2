@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_tab" />
+    <include android:id="@+id/headerTab" layout="@layout/layout_header_tab" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -40,7 +40,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
-                    android:text="NIM: 06.2022.1.07482 • Teknik Informatika • FTI ITATS"
+                    android:text="NIM: 06.2022.1.07482 â€¢ Teknik Informatika â€¢ FTI ITATS"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp" />
 
@@ -62,7 +62,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="✓ Mahasiswa Terverifikasi"
+                            android:text="âœ“ Mahasiswa Terverifikasi"
                             android:textColor="@color/on_surface"
                             android:textSize="13sp"
                             android:textStyle="bold" />
@@ -108,7 +108,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="★ 4.9 / 5"
+                        android:text="â˜… 4.9 / 5"
                         android:textColor="@color/on_surface"
                         android:textSize="17sp"
                         android:textStyle="bold" />
@@ -133,7 +133,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="⛽ 18x"
+                        android:text="â›½ 18x"
                         android:textColor="@color/on_surface"
                         android:textSize="17sp"
                         android:textStyle="bold" />
@@ -184,7 +184,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Plat L 4582 BC • Terverifikasi STNK"
+                        android:text="Plat L 4582 BC â€¢ Terverifikasi STNK"
                         android:textColor="@color/status_active"
                         android:textSize="12sp" />
                 </LinearLayout>
@@ -192,7 +192,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Kelola →"
+                    android:text="Kelola â†’"
                     android:textColor="@color/primary_container"
                     android:textSize="12sp"
                     android:textStyle="bold" />
@@ -220,7 +220,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:padding="14dp"
-                    android:text="🔒 Keamanan &amp; Verifikasi 2 Langkah  →"
+                    android:text="ðŸ”’ Keamanan &amp; Verifikasi 2 Langkah  â†’"
                     android:textColor="@color/on_surface"
                     android:textSize="14sp"
                     android:textStyle="bold" />
@@ -235,7 +235,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:padding="14dp"
-                    android:text="📜 Riwayat Tebengan &amp; Patungan Selesai (18x)  →"
+                    android:text="ðŸ“œ Riwayat Tebengan &amp; Patungan Selesai (18x)  â†’"
                     android:textColor="@color/on_surface"
                     android:textSize="14sp"
                     android:textStyle="bold" />
@@ -250,7 +250,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:padding="14dp"
-                    android:text="🛠️ Pusat Bantuan &amp; Status Offline (S24)  →"
+                    android:text="ðŸ› ï¸ Pusat Bantuan &amp; Status Offline (S24)  â†’"
                     android:textColor="@color/on_surface"
                     android:textSize="14sp"
                     android:textStyle="bold" />
@@ -270,5 +270,5 @@
         </LinearLayout>
     </ScrollView>
 
-    <include layout="@layout/layout_bottom_nav" />
+    <include android:id="@+id/bottomNav" layout="@layout/layout_bottom_nav" />
 </LinearLayout>

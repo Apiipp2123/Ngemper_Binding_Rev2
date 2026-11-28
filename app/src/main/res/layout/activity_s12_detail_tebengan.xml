@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_stack" />
+    <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -40,7 +40,7 @@
                         android:background="@drawable/bg_pill_neutral"
                         android:paddingHorizontal="10dp"
                         android:paddingVertical="4dp"
-                        android:text="🏍️ PERJALANAN MOTOR"
+                        android:text="ðŸï¸ PERJALANAN MOTOR"
                         android:textColor="@color/primary"
                         android:textSize="10sp"
                         android:textStyle="bold" />
@@ -63,7 +63,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="14dp"
-                    android:text="🟢 TITIK JEMPUT"
+                    android:text="ðŸŸ¢ TITIK JEMPUT"
                     android:textColor="@color/status_active"
                     android:textSize="10sp"
                     android:textStyle="bold" />
@@ -87,7 +87,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="14dp"
-                    android:text="📍 TUJUAN KAMPUS"
+                    android:text="ðŸ“ TUJUAN KAMPUS"
                     android:textColor="@color/primary"
                     android:textSize="10sp"
                     android:textStyle="bold" />
@@ -127,7 +127,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="Rizky Ananda ✓"
+                        android:text="Rizky Ananda âœ“"
                         android:textColor="@color/on_surface"
                         android:textSize="17sp"
                         android:textStyle="bold" />
@@ -148,7 +148,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
-                    android:text="NIM: 06.2022.1.07xxx • T. Informatika • ★ 4.9 (38x Nebeng)"
+                    android:text="NIM: 06.2022.1.07xxx â€¢ T. Informatika â€¢ â˜… 4.9 (38x Nebeng)"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp" />
 
@@ -228,7 +228,7 @@
                 android:layout_height="52dp"
                 android:layout_marginTop="18dp"
                 android:background="@drawable/bg_btn_primary"
-                android:text="Lanjut ke Konfirmasi Pesanan →"
+                android:text="Lanjut ke Konfirmasi Pesanan â†’"
                 android:textAllCaps="false"
                 android:textColor="@color/on_primary"
                 android:textSize="15sp"

@@ -2,22 +2,26 @@ package com.example.ngemper
 
 import android.content.Intent
 import android.os.Bundle
-import android.view.View
+import com.example.ngemper.databinding.ActivityS04BiodataProfilBinding
 
 class S04BiodataProfilActivity : BaseNgemperActivity() {
+
+    private lateinit var binding: ActivityS04BiodataProfilBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_s04_biodata_profil)
-        setupInsets()
-        setupStackHeader("Profil & Verifikasi KTM")
+        binding = ActivityS04BiodataProfilBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setupInsets(binding.main)
+        setupStackHeader(binding.headerStack, "Profil & Verifikasi KTM")
 
-        findViewById<View>(R.id.btnLanjutKtm).setOnClickListener {
+        binding.btnLanjutKtm.setOnClickListener {
             startActivity(Intent(this, S05UnggahKtmActivity::class.java))
         }
-        findViewById<View>(R.id.stepTab2).setOnClickListener {
+        binding.stepTab2.setOnClickListener {
             startActivity(Intent(this, S05UnggahKtmActivity::class.java))
         }
-        findViewById<View>(R.id.stepTab3).setOnClickListener {
+        binding.stepTab3.setOnClickListener {
             startActivity(Intent(this, S06StatusVerifikasiActivity::class.java))
         }
     }

@@ -19,7 +19,7 @@
             android:background="@drawable/bg_card_soft"
             android:paddingHorizontal="12dp"
             android:paddingVertical="8dp"
-            android:text="← Ubah Akun"
+            android:text="â† Ubah Akun"
             android:textColor="@color/primary"
             android:textSize="13sp"
             android:textStyle="bold" />
@@ -37,7 +37,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
-            android:text="Langkah Keamanan 2FA SSO ITATS • S03"
+            android:text="Langkah Keamanan 2FA SSO ITATS â€¢ S03"
             android:textColor="@color/on_surface_variant"
             android:textSize="13sp" />
 
@@ -149,7 +149,7 @@
                     android:layout_marginHorizontal="4dp"
                     android:background="@drawable/bg_input"
                     android:gravity="center"
-                    android:hint="•"
+                    android:hint="â€¢"
                     android:inputType="number"
                     android:maxLength="1"
                     android:textColor="@color/primary"
@@ -162,7 +162,7 @@
                     android:layout_marginHorizontal="4dp"
                     android:background="@drawable/bg_input"
                     android:gravity="center"
-                    android:hint="•"
+                    android:hint="â€¢"
                     android:inputType="number"
                     android:maxLength="1"
                     android:textColor="@color/primary"
@@ -175,7 +175,7 @@
                     android:layout_marginHorizontal="4dp"
                     android:background="@drawable/bg_input"
                     android:gravity="center"
-                    android:hint="•"
+                    android:hint="â€¢"
                     android:inputType="number"
                     android:maxLength="1"
                     android:textColor="@color/primary"
@@ -204,7 +204,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="✓ Verifikasi identitas menjamin keamanan setiap perjalanan tebengan."
+                android:text="âœ“ Verifikasi identitas menjamin keamanan setiap perjalanan tebengan."
                 android:textColor="@color/on_surface"
                 android:textSize="13sp" />
         </LinearLayout>

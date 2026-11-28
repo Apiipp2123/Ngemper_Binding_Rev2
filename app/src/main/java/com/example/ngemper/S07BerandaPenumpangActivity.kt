@@ -2,41 +2,45 @@ package com.example.ngemper
 
 import android.content.Intent
 import android.os.Bundle
-import android.view.View
+import com.example.ngemper.databinding.ActivityS07BerandaPenumpangBinding
 
 class S07BerandaPenumpangActivity : BaseNgemperActivity() {
+
+    private lateinit var binding: ActivityS07BerandaPenumpangBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_s07_beranda_penumpang)
-        setupInsets()
-        setupTabHeader(isDriverMode = false)
-        setupBottomNav(R.id.navBeranda)
+        binding = ActivityS07BerandaPenumpangBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setupInsets(binding.main)
+        setupTabHeader(binding.headerTab, isDriverMode = false)
+        setupBottomNav(binding.bottomNav, R.id.navBeranda)
 
-        findViewById<View>(R.id.btnTiketTebengan).setOnClickListener {
+        binding.btnTiketTebengan.setOnClickListener {
             startActivity(Intent(this, S15StatusPesananActivity::class.java))
         }
-        findViewById<View>(R.id.btnPesananSaya).setOnClickListener {
+        binding.btnPesananSaya.setOnClickListener {
             startActivity(Intent(this, S14PesananSayaActivity::class.java))
         }
-        findViewById<View>(R.id.btnPilihTitikPeta).setOnClickListener {
+        binding.btnPilihTitikPeta.setOnClickListener {
             startActivity(Intent(this, S09PilihLokasiPetaActivity::class.java))
         }
-        findViewById<View>(R.id.btnCariTebenganSekarang).setOnClickListener {
+        binding.btnCariTebenganSekarang.setOnClickListener {
             startActivity(Intent(this, S10CariTebenganActivity::class.java))
         }
-        findViewById<View>(R.id.tvLihatSemua).setOnClickListener {
+        binding.tvLihatSemua.setOnClickListener {
             startActivity(Intent(this, S11HasilTebenganActivity::class.java))
         }
-        findViewById<View>(R.id.btnNebeng1).setOnClickListener {
+        binding.btnNebeng1.setOnClickListener {
             startActivity(Intent(this, S12DetailTebenganActivity::class.java))
         }
-        findViewById<View>(R.id.btnNebeng2).setOnClickListener {
+        binding.btnNebeng2.setOnClickListener {
             startActivity(Intent(this, S12DetailTebenganActivity::class.java))
         }
-        findViewById<View>(R.id.cardTebengan1).setOnClickListener {
+        binding.cardTebengan1.setOnClickListener {
             startActivity(Intent(this, S12DetailTebenganActivity::class.java))
         }
-        findViewById<View>(R.id.cardTebengan2).setOnClickListener {
+        binding.cardTebengan2.setOnClickListener {
             startActivity(Intent(this, S12DetailTebenganActivity::class.java))
         }
     }

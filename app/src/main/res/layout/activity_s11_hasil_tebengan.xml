@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_stack" />
+    <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -38,7 +38,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Halte Merr Mulyorejo → Gerbang ITATS"
+                        android:text="Halte Merr Mulyorejo â†’ Gerbang ITATS"
                         android:textColor="@color/primary_container"
                         android:textSize="13sp"
                         android:textStyle="bold" />
@@ -46,7 +46,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Hari Ini, 07.30 - 08.15 WIB • 3 Tebengan Tersedia"
+                        android:text="Hari Ini, 07.30 - 08.15 WIB â€¢ 3 Tebengan Tersedia"
                         android:textColor="@color/on_surface_variant"
                         android:textSize="11sp" />
                 </LinearLayout>
@@ -85,7 +85,7 @@
                         android:background="@drawable/bg_pill_neutral"
                         android:paddingHorizontal="10dp"
                         android:paddingVertical="4dp"
-                        android:text="⏰ 07.40 WIB • Est. 12 mnt"
+                        android:text="â° 07.40 WIB â€¢ Est. 12 mnt"
                         android:textColor="@color/primary_container"
                         android:textSize="11sp"
                         android:textStyle="bold" />
@@ -111,7 +111,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="10dp"
-                    android:text="Rizky Ananda ✓  (4.9 ★)"
+                    android:text="Rizky Ananda âœ“  (4.9 â˜…)"
                     android:textColor="@color/on_surface"
                     android:textSize="16sp"
                     android:textStyle="bold" />
@@ -119,7 +119,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Teknik Elektro '22 • Honda Beat Street (L 4182 AC)"
+                    android:text="Teknik Elektro '22 â€¢ Honda Beat Street (L 4182 AC)"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp" />
 
@@ -160,7 +160,7 @@
                         android:layout_height="38dp"
                         android:background="@drawable/bg_btn_primary"
                         android:paddingHorizontal="14dp"
-                        android:text="Pilih &amp; Detail →"
+                        android:text="Pilih &amp; Detail â†’"
                         android:textAllCaps="false"
                         android:textColor="@color/on_primary"
                         android:textSize="12sp"
@@ -189,7 +189,7 @@
                         android:background="@drawable/bg_pill_neutral"
                         android:paddingHorizontal="10dp"
                         android:paddingVertical="4dp"
-                        android:text="⏰ 07.50 WIB • Est. 15 mnt"
+                        android:text="â° 07.50 WIB â€¢ Est. 15 mnt"
                         android:textColor="@color/primary_container"
                         android:textSize="11sp"
                         android:textStyle="bold" />
@@ -215,7 +215,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="10dp"
-                    android:text="Dimas Saputra ✓  (4.8 ★)"
+                    android:text="Dimas Saputra âœ“  (4.8 â˜…)"
                     android:textColor="@color/on_surface"
                     android:textSize="16sp"
                     android:textStyle="bold" />
@@ -223,7 +223,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Teknik Lingkungan '21 • Toyota Avanza Putih (L 1290 XY) • AC Dingin"
+                    android:text="Teknik Lingkungan '21 â€¢ Toyota Avanza Putih (L 1290 XY) â€¢ AC Dingin"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp" />
 
@@ -264,7 +264,7 @@
                         android:layout_height="38dp"
                         android:background="@drawable/bg_btn_primary"
                         android:paddingHorizontal="14dp"
-                        android:text="Pilih &amp; Detail →"
+                        android:text="Pilih &amp; Detail â†’"
                         android:textAllCaps="false"
                         android:textColor="@color/on_primary"
                         android:textSize="12sp"
@@ -293,7 +293,7 @@
                         android:background="@drawable/bg_pill_neutral"
                         android:paddingHorizontal="10dp"
                         android:paddingVertical="4dp"
-                        android:text="⏰ 08.05 WIB • Est. 10 mnt"
+                        android:text="â° 08.05 WIB â€¢ Est. 10 mnt"
                         android:textColor="@color/primary_container"
                         android:textSize="11sp"
                         android:textStyle="bold" />
@@ -319,7 +319,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="10dp"
-                    android:text="Farhan Maulana ✓  (5.0 ★)"
+                    android:text="Farhan Maulana âœ“  (5.0 â˜…)"
                     android:textColor="@color/on_surface"
                     android:textSize="16sp"
                     android:textStyle="bold" />
@@ -327,7 +327,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Desain Produk '23 • Yamaha NMAX (W 3091 PB) • Helm Bersih"
+                    android:text="Desain Produk '23 â€¢ Yamaha NMAX (W 3091 PB) â€¢ Helm Bersih"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp" />
 
@@ -368,7 +368,7 @@
                         android:layout_height="38dp"
                         android:background="@drawable/bg_btn_primary"
                         android:paddingHorizontal="14dp"
-                        android:text="Pilih &amp; Detail →"
+                        android:text="Pilih &amp; Detail â†’"
                         android:textAllCaps="false"
                         android:textColor="@color/on_primary"
                         android:textSize="12sp"
@@ -378,5 +378,5 @@
         </LinearLayout>
     </ScrollView>
 
-    <include layout="@layout/layout_bottom_nav" />
+    <include android:id="@+id/bottomNav" layout="@layout/layout_bottom_nav" />
 </LinearLayout>

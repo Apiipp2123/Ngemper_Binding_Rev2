@@ -2,29 +2,33 @@ package com.example.ngemper
 
 import android.content.Intent
 import android.os.Bundle
-import android.view.View
+import com.example.ngemper.databinding.ActivityS19PermintaanMasukBinding
 
 class S19PermintaanMasukActivity : BaseNgemperActivity() {
+
+    private lateinit var binding: ActivityS19PermintaanMasukBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_s19_permintaan_masuk)
-        setupInsets()
-        setupStackHeader("Permintaan Masuk")
-        setupBottomNav(R.id.navPesanan)
+        binding = ActivityS19PermintaanMasukBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setupInsets(binding.main)
+        setupStackHeader(binding.headerStack, "Permintaan Masuk")
+        setupBottomNav(binding.bottomNav, R.id.navPesanan)
 
-        findViewById<View>(R.id.btnKeKelolaTawaran).setOnClickListener {
+        binding.btnKeKelolaTawaran.setOnClickListener {
             startActivity(Intent(this, S18KelolaTawaranActivity::class.java))
         }
-        findViewById<View>(R.id.btnTerima1).setOnClickListener {
+        binding.btnTerima1.setOnClickListener {
             startActivity(Intent(this, S18KelolaTawaranActivity::class.java))
         }
-        findViewById<View>(R.id.btnTolak1).setOnClickListener {
+        binding.btnTolak1.setOnClickListener {
             startActivity(Intent(this, S08BerandaPengemudiActivity::class.java))
         }
-        findViewById<View>(R.id.btnTerima2).setOnClickListener {
+        binding.btnTerima2.setOnClickListener {
             startActivity(Intent(this, S18KelolaTawaranActivity::class.java))
         }
-        findViewById<View>(R.id.btnTolak2).setOnClickListener {
+        binding.btnTolak2.setOnClickListener {
             startActivity(Intent(this, S08BerandaPengemudiActivity::class.java))
         }
     }

@@ -25,7 +25,7 @@
                 android:layout_height="38dp"
                 android:background="@drawable/bg_circle_soft"
                 android:gravity="center"
-                android:text="←"
+                android:text="â†"
                 android:textColor="@color/primary_container"
                 android:textSize="18sp"
                 android:textStyle="bold" />
@@ -48,7 +48,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="KOMUNITAS RESMI • S02"
+                    android:text="KOMUNITAS RESMI â€¢ S02"
                     android:textColor="@color/status_active"
                     android:textSize="10sp"
                     android:textStyle="bold" />
@@ -60,7 +60,7 @@
                 android:background="@drawable/bg_pill_neutral"
                 android:paddingHorizontal="10dp"
                 android:paddingVertical="5dp"
-                android:text="● Kampus Klampis"
+                android:text="â— Kampus Klampis"
                 android:textColor="@color/on_surface_variant"
                 android:textSize="11sp"
                 android:textStyle="bold" />
@@ -136,7 +136,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="✓ Domain Valid"
+                    android:text="âœ“ Domain Valid"
                     android:textColor="@color/status_active"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -257,7 +257,7 @@
             android:layout_height="52dp"
             android:layout_marginTop="18dp"
             android:background="@drawable/bg_btn_primary"
-            android:text="Kirim Kode Verifikasi →"
+            android:text="Kirim Kode Verifikasi â†’"
             android:textAllCaps="false"
             android:textColor="@color/on_primary"
             android:textSize="15sp"
@@ -268,7 +268,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
             android:gravity="center"
-            android:text="Terenkripsi Standar SSO ITATS • Khusus Sivitas Akademika"
+            android:text="Terenkripsi Standar SSO ITATS â€¢ Khusus Sivitas Akademika"
             android:textColor="@color/on_surface_variant"
             android:textSize="11sp" />
 

@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_stack" />
+    <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -33,7 +33,7 @@
                     android:background="@drawable/bg_pill_danger"
                     android:paddingHorizontal="10dp"
                     android:paddingVertical="4dp"
-                    android:text="⚠️ PEMBATALAN PESANAN • S16"
+                    android:text="âš ï¸ PEMBATALAN PESANAN â€¢ S16"
                     android:textColor="@color/status_cancelled_text"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -109,7 +109,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="12dp"
-                    android:text="Catatan Tambahan (Opsional • Maks. 140 karakter)"
+                    android:text="Catatan Tambahan (Opsional â€¢ Maks. 140 karakter)"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp"
                     android:textStyle="bold" />

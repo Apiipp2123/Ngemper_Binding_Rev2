@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_stack" />
+    <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -31,7 +31,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Ringkasan Tebengan • S13"
+                    android:text="Ringkasan Tebengan â€¢ S13"
                     android:textColor="@color/primary_container"
                     android:textSize="16sp"
                     android:textStyle="bold" />
@@ -40,7 +40,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:text="Driver: Rizky Ananda (Honda Beat Street • L 3829 AB)"
+                    android:text="Driver: Rizky Ananda (Honda Beat Street â€¢ L 3829 AB)"
                     android:textColor="@color/on_surface"
                     android:textSize="13sp"
                     android:textStyle="bold" />
@@ -49,7 +49,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:text="Rute: Halte Merr Mulyorejo → Lobby Utama ITATS"
+                    android:text="Rute: Halte Merr Mulyorejo â†’ Lobby Utama ITATS"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="13sp" />
             </LinearLayout>

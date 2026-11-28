@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_stack" />
+    <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -30,7 +30,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="Kendaraan Pengemudi • S20"
+                    android:text="Kendaraan Pengemudi â€¢ S20"
                     android:textColor="@color/primary_container"
                     android:textSize="16sp"
                     android:textStyle="bold" />
@@ -86,7 +86,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
-                    android:text="Plat L 4582 BC • Motor • Hitam Metalik"
+                    android:text="Plat L 4582 BC â€¢ Motor â€¢ Hitam Metalik"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="13sp" />
 
@@ -111,7 +111,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="✓ Terverifikasi STNK"
+                        android:text="âœ“ Terverifikasi STNK"
                         android:textColor="@color/status_active"
                         android:textSize="12sp"
                         android:textStyle="bold" />

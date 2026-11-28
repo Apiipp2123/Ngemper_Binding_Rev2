@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_stack" />
+    <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -26,7 +26,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:background="@drawable/bg_card_white"
-                android:hint="🔍 Cari titik temu, gerbang, warkop..."
+                android:hint="ðŸ” Cari titik temu, gerbang, warkop..."
                 android:paddingHorizontal="14dp"
                 android:text="Jl. Arief Rahman Hakim No.100"
                 android:textColor="@color/on_surface"
@@ -46,7 +46,7 @@
                     android:background="@drawable/bg_pill_neutral"
                     android:paddingHorizontal="12dp"
                     android:paddingVertical="6dp"
-                    android:text="🎯 Gunakan Lokasi Saat Ini (GPS)"
+                    android:text="ðŸŽ¯ Gunakan Lokasi Saat Ini (GPS)"
                     android:textColor="@color/primary"
                     android:textSize="12sp"
                     android:textStyle="bold" />
@@ -62,7 +62,7 @@
                     android:background="@drawable/bg_pill_active"
                     android:paddingHorizontal="10dp"
                     android:paddingVertical="4dp"
-                    android:text="● GPS Siap"
+                    android:text="â— GPS Siap"
                     android:textColor="@color/status_active_text"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -87,7 +87,7 @@
                         android:background="@drawable/bg_pill_primary"
                         android:paddingHorizontal="12dp"
                         android:paddingVertical="7dp"
-                        android:text="🎓 Gerbang ITATS"
+                        android:text="ðŸŽ“ Gerbang ITATS"
                         android:textColor="@color/on_primary"
                         android:textSize="12sp"
                         android:textStyle="bold" />
@@ -99,7 +99,7 @@
                         android:background="@drawable/bg_card_white"
                         android:paddingHorizontal="12dp"
                         android:paddingVertical="7dp"
-                        android:text="🚌 Halte Merr"
+                        android:text="ðŸšŒ Halte Merr"
                         android:textColor="@color/on_surface"
                         android:textSize="12sp" />
 
@@ -110,7 +110,7 @@
                         android:background="@drawable/bg_card_white"
                         android:paddingHorizontal="12dp"
                         android:paddingVertical="7dp"
-                        android:text="🏪 Indomaret Klampis"
+                        android:text="ðŸª Indomaret Klampis"
                         android:textColor="@color/on_surface"
                         android:textSize="12sp" />
 
@@ -121,7 +121,7 @@
                         android:background="@drawable/bg_card_white"
                         android:paddingHorizontal="12dp"
                         android:paddingVertical="7dp"
-                        android:text="⛽ SPBU ARH"
+                        android:text="â›½ SPBU ARH"
                         android:textColor="@color/on_surface"
                         android:textSize="12sp" />
                 </LinearLayout>
@@ -143,7 +143,7 @@
                     android:background="@drawable/bg_pill_white"
                     android:paddingHorizontal="12dp"
                     android:paddingVertical="5dp"
-                    android:text="● Kawasan Klampis &amp; ARH Surabaya"
+                    android:text="â— Kawasan Klampis &amp; ARH Surabaya"
                     android:textColor="@color/primary_container"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -154,7 +154,7 @@
                     android:layout_marginTop="20dp"
                     android:background="@drawable/bg_circle_primary"
                     android:gravity="center"
-                    android:text="📍"
+                    android:text="ðŸ“"
                     android:textSize="22sp" />
 
                 <TextView
@@ -238,7 +238,7 @@
                     android:layout_height="52dp"
                     android:layout_marginTop="16dp"
                     android:background="@drawable/bg_btn_primary"
-                    android:text="✓ Konfirmasi Titik Ini"
+                    android:text="âœ“ Konfirmasi Titik Ini"
                     android:textAllCaps="false"
                     android:textColor="@color/on_primary"
                     android:textSize="15sp"

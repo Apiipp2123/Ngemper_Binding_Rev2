@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_tab" />
+    <include android:id="@+id/headerTab" layout="@layout/layout_header_tab" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -40,7 +40,7 @@
                         android:background="@drawable/bg_pill_active"
                         android:paddingHorizontal="10dp"
                         android:paddingVertical="4dp"
-                        android:text="● TAWARAN BUKA RUTE AKTIF"
+                        android:text="â— TAWARAN BUKA RUTE AKTIF"
                         android:textColor="@color/status_active_text"
                         android:textSize="10sp"
                         android:textStyle="bold" />
@@ -73,14 +73,14 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Titik Berangkat (07.45 WIB • Pagi Ini)"
+                        android:text="Titik Berangkat (07.45 WIB â€¢ Pagi Ini)"
                         android:textColor="@color/on_surface_variant"
                         android:textSize="11sp" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="🟢 Rungkut Asri Timur IV"
+                        android:text="ðŸŸ¢ Rungkut Asri Timur IV"
                         android:textColor="@color/on_surface"
                         android:textSize="14sp"
                         android:textStyle="bold" />
@@ -89,7 +89,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="6dp"
-                        android:text="📍 Gerbang Utama ITATS"
+                        android:text="ðŸ“ Gerbang Utama ITATS"
                         android:textColor="@color/primary_container"
                         android:textSize="14sp"
                         android:textStyle="bold" />
@@ -106,7 +106,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="Honda Vario 160 • L 4589 AB"
+                        android:text="Honda Vario 160 â€¢ L 4589 AB"
                         android:textColor="@color/on_surface"
                         android:textSize="13sp"
                         android:textStyle="bold" />
@@ -126,7 +126,7 @@
                     android:layout_height="46dp"
                     android:layout_marginTop="12dp"
                     android:background="@drawable/bg_btn_secondary"
-                    android:text="Lihat 2 Permintaan Masuk Penumpang →"
+                    android:text="Lihat 2 Permintaan Masuk Penumpang â†’"
                     android:textAllCaps="false"
                     android:textColor="@color/on_secondary_container"
                     android:textSize="13sp"
@@ -175,7 +175,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Senin s/d Kamis  •  Aktif"
+                            android:text="Senin s/d Kamis  â€¢  Aktif"
                             android:textColor="@color/on_surface"
                             android:textSize="14sp"
                             android:textStyle="bold" />
@@ -183,7 +183,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="⏰ 07:30 WIB • 1 Kursi"
+                            android:text="â° 07:30 WIB â€¢ 1 Kursi"
                             android:textColor="@color/on_surface_variant"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -240,7 +240,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Pedoman Aman Solidaritas ITATS • Safety First"
+                    android:text="Pedoman Aman Solidaritas ITATS â€¢ Safety First"
                     android:textColor="@color/on_surface"
                     android:textSize="13sp"
                     android:textStyle="bold" />
@@ -256,5 +256,5 @@
         </LinearLayout>
     </ScrollView>
 
-    <include layout="@layout/layout_bottom_nav" />
+    <include android:id="@+id/bottomNav" layout="@layout/layout_bottom_nav" />
 </LinearLayout>

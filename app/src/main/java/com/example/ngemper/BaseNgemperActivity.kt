@@ -2,23 +2,23 @@ package com.example.ngemper
 
 import android.content.Intent
 import android.view.View
-import android.widget.TextView
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
+import com.example.ngemper.databinding.LayoutBottomNavBinding
+import com.example.ngemper.databinding.LayoutHeaderStackBinding
+import com.example.ngemper.databinding.LayoutHeaderTabBinding
 
 open class BaseNgemperActivity : AppCompatActivity() {
 
-    protected fun setupInsets() {
+    protected fun setupInsets(rootView: View) {
         enableEdgeToEdge()
-        findViewById<View>(R.id.main)?.let { root ->
-            ViewCompat.setOnApplyWindowInsetsListener(root) { v, insets ->
-                val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-                v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
-                insets
-            }
+        ViewCompat.setOnApplyWindowInsetsListener(rootView) { v, insets ->
+            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
+            insets
         }
     }
 
@@ -27,61 +27,73 @@ open class BaseNgemperActivity : AppCompatActivity() {
         startActivity(Intent(this, target))
     }
 
-    protected fun setupStackHeader(title: String) {
-        findViewById<TextView>(R.id.tvHeaderTitle)?.text = title
-        findViewById<View>(R.id.btnBack)?.setOnClickListener { finish() }
-        findViewById<View>(R.id.btnHeaderProfile)?.setOnClickListener {
+    protected fun setupStackHeader(headerBinding: LayoutHeaderStackBinding, title: String) {
+        headerBinding.tvHeaderTitle.text = title
+        headerBinding.btnBack.setOnClickListener { finish() }
+        headerBinding.btnHeaderProfile.setOnClickListener {
             navigateTo(S23ProfilMahasiswaActivity::class.java)
         }
     }
 
-    protected fun setupTabHeader(isDriverMode: Boolean = false) {
-        val btnPenumpang = findViewById<TextView>(R.id.btnRolePenumpang)
-        val btnPengemudi = findViewById<TextView>(R.id.btnRolePengemudi)
-
+    protected fun setupTabHeader(
+        headerBinding: LayoutHeaderTabBinding,
+        isDriverMode: Boolean = false
+    ) {
         if (isDriverMode) {
-            btnPenumpang?.background = null
-            btnPenumpang?.setTextColor(ContextCompat.getColor(this, R.color.on_surface_variant))
-            btnPengemudi?.setBackgroundResource(R.drawable.bg_pill_white)
-            btnPengemudi?.setTextColor(ContextCompat.getColor(this, R.color.primary_container))
+            headerBinding.btnRolePenumpang.background = null
+            headerBinding.btnRolePenumpang.setTextColor(
+                ContextCompat.getColor(this, R.color.on_surface_variant)
+            )
+            headerBinding.btnRolePengemudi.setBackgroundResource(R.drawable.bg_pill_white)
+            headerBinding.btnRolePengemudi.setTextColor(
+                ContextCompat.getColor(this, R.color.primary_container)
+            )
         } else {
-            btnPenumpang?.setBackgroundResource(R.drawable.bg_pill_white)
-            btnPenumpang?.setTextColor(ContextCompat.getColor(this, R.color.primary_container))
-            btnPengemudi?.background = null
-            btnPengemudi?.setTextColor(ContextCompat.getColor(this, R.color.on_surface_variant))
+            headerBinding.btnRolePenumpang.setBackgroundResource(R.drawable.bg_pill_white)
+            headerBinding.btnRolePenumpang.setTextColor(
+                ContextCompat.getColor(this, R.color.primary_container)
+            )
+            headerBinding.btnRolePengemudi.background = null
+            headerBinding.btnRolePengemudi.setTextColor(
+                ContextCompat.getColor(this, R.color.on_surface_variant)
+            )
         }
 
-        btnPenumpang?.setOnClickListener { navigateTo(S07BerandaPenumpangActivity::class.java) }
-        btnPengemudi?.setOnClickListener { navigateTo(S08BerandaPengemudiActivity::class.java) }
-        findViewById<View>(R.id.btnHeaderProfile)?.setOnClickListener {
-            navigateTo(S23ProfilMahasiswaActivity::class.java)
-        }
-    }
-
-    protected fun setupBottomNav(activeTabId: Int = -1) {
-        findViewById<View>(R.id.navBeranda)?.setOnClickListener {
+        headerBinding.btnRolePenumpang.setOnClickListener {
             navigateTo(S07BerandaPenumpangActivity::class.java)
         }
-        findViewById<View>(R.id.navCari)?.setOnClickListener {
+        headerBinding.btnRolePengemudi.setOnClickListener {
+            navigateTo(S08BerandaPengemudiActivity::class.java)
+        }
+        headerBinding.btnHeaderProfile.setOnClickListener {
+            navigateTo(S23ProfilMahasiswaActivity::class.java)
+        }
+    }
+
+    protected fun setupBottomNav(navBinding: LayoutBottomNavBinding, activeTabId: Int = -1) {
+        navBinding.navBeranda.setOnClickListener {
+            navigateTo(S07BerandaPenumpangActivity::class.java)
+        }
+        navBinding.navCari.setOnClickListener {
             navigateTo(S10CariTebenganActivity::class.java)
         }
-        findViewById<View>(R.id.navPesanan)?.setOnClickListener {
+        navBinding.navPesanan.setOnClickListener {
             navigateTo(S14PesananSayaActivity::class.java)
         }
-        findViewById<View>(R.id.navNotifikasi)?.setOnClickListener {
+        navBinding.navNotifikasi.setOnClickListener {
             navigateTo(S21NotifikasiActivity::class.java)
         }
-        findViewById<View>(R.id.navProfil)?.setOnClickListener {
+        navBinding.navProfil.setOnClickListener {
             navigateTo(S23ProfilMahasiswaActivity::class.java)
         }
 
         val activeColor = ContextCompat.getColor(this, R.color.primary_container)
         when (activeTabId) {
-            R.id.navBeranda -> findViewById<TextView>(R.id.tvNavBeranda)?.setTextColor(activeColor)
-            R.id.navCari -> findViewById<TextView>(R.id.tvNavCari)?.setTextColor(activeColor)
-            R.id.navPesanan -> findViewById<TextView>(R.id.tvNavPesanan)?.setTextColor(activeColor)
-            R.id.navNotifikasi -> findViewById<TextView>(R.id.tvNavNotifikasi)?.setTextColor(activeColor)
-            R.id.navProfil -> findViewById<TextView>(R.id.tvNavProfil)?.setTextColor(activeColor)
+            R.id.navBeranda -> navBinding.tvNavBeranda.setTextColor(activeColor)
+            R.id.navCari -> navBinding.tvNavCari.setTextColor(activeColor)
+            R.id.navPesanan -> navBinding.tvNavPesanan.setTextColor(activeColor)
+            R.id.navNotifikasi -> navBinding.tvNavNotifikasi.setTextColor(activeColor)
+            R.id.navProfil -> navBinding.tvNavProfil.setTextColor(activeColor)
         }
     }
 }

@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_tab" />
+    <include android:id="@+id/headerTab" layout="@layout/layout_header_tab" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -44,7 +44,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="● 2 notifikasi baru belum dibaca"
+                        android:text="â— 2 notifikasi baru belum dibaca"
                         android:textColor="@color/on_surface_variant"
                         android:textSize="11sp" />
                 </LinearLayout>
@@ -55,7 +55,7 @@
                     android:background="@drawable/bg_pill_neutral"
                     android:paddingHorizontal="12dp"
                     android:paddingVertical="6dp"
-                    android:text="✓ Tandai Baca"
+                    android:text="âœ“ Tandai Baca"
                     android:textColor="@color/primary_container"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -73,7 +73,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="SEMANGAT SOLIDARITAS • #SolidITATS"
+                    android:text="SEMANGAT SOLIDARITAS â€¢ #SolidITATS"
                     android:textColor="@color/secondary_container"
                     android:textSize="10sp"
                     android:textStyle="bold" />
@@ -108,7 +108,7 @@
                         android:background="@drawable/bg_pill_active"
                         android:paddingHorizontal="8dp"
                         android:paddingVertical="3dp"
-                        android:text="● Pesanan Diterima"
+                        android:text="â— Pesanan Diterima"
                         android:textColor="@color/status_active_text"
                         android:textSize="10sp"
                         android:textStyle="bold" />
@@ -139,7 +139,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
-                    android:text="Siap dijemput pukul 07.45 WIB di Halte Rungkut • Honda Vario 160 (L 4521 ABC)."
+                    android:text="Siap dijemput pukul 07.45 WIB di Halte Rungkut â€¢ Honda Vario 160 (L 4521 ABC)."
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp" />
 
@@ -150,7 +150,7 @@
                     android:background="@drawable/bg_pill_primary"
                     android:paddingHorizontal="12dp"
                     android:paddingVertical="5dp"
-                    android:text="Buka Status &amp; Live Map →"
+                    android:text="Buka Status &amp; Live Map â†’"
                     android:textColor="@color/on_primary"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -177,7 +177,7 @@
                         android:background="@drawable/bg_pill_waiting"
                         android:paddingHorizontal="8dp"
                         android:paddingVertical="3dp"
-                        android:text="⏳ Permintaan Masuk"
+                        android:text="â³ Permintaan Masuk"
                         android:textColor="@color/status_waiting_text"
                         android:textSize="10sp"
                         android:textStyle="bold" />
@@ -208,7 +208,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
-                    android:text="Rute Merr → ITATS. Tersisa 08:42 untuk konfirmasi!"
+                    android:text="Rute Merr â†’ ITATS. Tersisa 08:42 untuk konfirmasi!"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -229,7 +229,7 @@
                     android:background="@drawable/bg_pill_accepted"
                     android:paddingHorizontal="8dp"
                     android:paddingVertical="3dp"
-                    android:text="🎓 Akun Terverifikasi • 1 jam lalu"
+                    android:text="ðŸŽ“ Akun Terverifikasi â€¢ 1 jam lalu"
                     android:textColor="@color/status_accepted_text"
                     android:textSize="10sp"
                     android:textStyle="bold" />
@@ -247,7 +247,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
-                    android:text="06.2021.1.07432 • Teknik Informatika — Valid hingga 2025/2026 Semester Genap."
+                    android:text="06.2021.1.07432 â€¢ Teknik Informatika â€” Valid hingga 2025/2026 Semester Genap."
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -268,7 +268,7 @@
                     android:background="@drawable/bg_pill_neutral"
                     android:paddingHorizontal="8dp"
                     android:paddingVertical="3dp"
-                    android:text="⏰ Jadwal Kuliah • Kemarin"
+                    android:text="â° Jadwal Kuliah â€¢ Kemarin"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="10sp"
                     android:textStyle="bold" />
@@ -286,12 +286,12 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
-                    android:text="Manajemen Proyek 30 menit lagi di Gedung D Lt. 2 • Ruang D-204 ITATS."
+                    android:text="Manajemen Proyek 30 menit lagi di Gedung D Lt. 2 â€¢ Ruang D-204 ITATS."
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp" />
             </LinearLayout>
         </LinearLayout>
     </ScrollView>
 
-    <include layout="@layout/layout_bottom_nav" />
+    <include android:id="@+id/bottomNav" layout="@layout/layout_bottom_nav" />
 </LinearLayout>

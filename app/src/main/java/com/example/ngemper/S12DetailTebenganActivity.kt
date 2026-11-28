@@ -2,16 +2,20 @@ package com.example.ngemper
 
 import android.content.Intent
 import android.os.Bundle
-import android.view.View
+import com.example.ngemper.databinding.ActivityS12DetailTebenganBinding
 
 class S12DetailTebenganActivity : BaseNgemperActivity() {
+
+    private lateinit var binding: ActivityS12DetailTebenganBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_s12_detail_tebengan)
-        setupInsets()
-        setupStackHeader("Detail Tebengan")
+        binding = ActivityS12DetailTebenganBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setupInsets(binding.main)
+        setupStackHeader(binding.headerStack, "Detail Tebengan")
 
-        findViewById<View>(R.id.btnLanjutKonfirmasi).setOnClickListener {
+        binding.btnLanjutKonfirmasi.setOnClickListener {
             startActivity(Intent(this, S13KonfirmasiPesananActivity::class.java))
         }
     }

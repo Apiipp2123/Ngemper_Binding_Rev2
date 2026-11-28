@@ -2,24 +2,28 @@ package com.example.ngemper
 
 import android.content.Intent
 import android.os.Bundle
-import android.view.View
+import com.example.ngemper.databinding.ActivityS11HasilTebenganBinding
 
 class S11HasilTebenganActivity : BaseNgemperActivity() {
+
+    private lateinit var binding: ActivityS11HasilTebenganBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_s11_hasil_tebengan)
-        setupInsets()
-        setupStackHeader("Hasil Tebengan")
-        setupBottomNav(R.id.navCari)
+        binding = ActivityS11HasilTebenganBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setupInsets(binding.main)
+        setupStackHeader(binding.headerStack, "Hasil Tebengan")
+        setupBottomNav(binding.bottomNav, R.id.navCari)
 
-        findViewById<View>(R.id.btnUbahPencarian).setOnClickListener { finish() }
-        findViewById<View>(R.id.btnPilihRizky).setOnClickListener {
+        binding.btnUbahPencarian.setOnClickListener { finish() }
+        binding.btnPilihRizky.setOnClickListener {
             startActivity(Intent(this, S12DetailTebenganActivity::class.java))
         }
-        findViewById<View>(R.id.btnPilihDimas).setOnClickListener {
+        binding.btnPilihDimas.setOnClickListener {
             startActivity(Intent(this, S12DetailTebenganActivity::class.java))
         }
-        findViewById<View>(R.id.btnPilihFarhan).setOnClickListener {
+        binding.btnPilihFarhan.setOnClickListener {
             startActivity(Intent(this, S12DetailTebenganActivity::class.java))
         }
     }

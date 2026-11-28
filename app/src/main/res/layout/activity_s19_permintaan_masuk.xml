@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_stack" />
+    <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -81,7 +81,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="⏳ Masa Tunggu: 08:30"
+                        android:text="â³ Masa Tunggu: 08:30"
                         android:textColor="@color/status_waiting"
                         android:textSize="11sp"
                         android:textStyle="bold" />
@@ -102,7 +102,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="10dp"
-                    android:text="Dinda Larasati ✓  •  ★ 4.9 (18)"
+                    android:text="Dinda Larasati âœ“  â€¢  â˜… 4.9 (18)"
                     android:textColor="@color/on_surface"
                     android:textSize="16sp"
                     android:textStyle="bold" />
@@ -125,7 +125,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="📍 Alfamart Merr II (+300m searah)"
+                        android:text="ðŸ“ Alfamart Merr II (+300m searah)"
                         android:textColor="@color/on_surface"
                         android:textSize="13sp"
                         android:textStyle="bold" />
@@ -152,7 +152,7 @@
                         android:layout_marginEnd="6dp"
                         android:layout_weight="1"
                         android:background="@drawable/bg_card_container"
-                        android:text="✕ Tolak"
+                        android:text="âœ• Tolak"
                         android:textAllCaps="false"
                         android:textColor="@color/on_surface"
                         android:textSize="13sp"
@@ -165,7 +165,7 @@
                         android:layout_marginStart="6dp"
                         android:layout_weight="1.4"
                         android:background="@drawable/bg_btn_primary"
-                        android:text="✓ Terima Tebengan"
+                        android:text="âœ“ Terima Tebengan"
                         android:textAllCaps="false"
                         android:textColor="@color/on_primary"
                         android:textSize="13sp"
@@ -185,7 +185,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Budi Prasetyo ✓  •  ★ 4.8 (31)"
+                    android:text="Budi Prasetyo âœ“  â€¢  â˜… 4.8 (31)"
                     android:textColor="@color/on_surface"
                     android:textSize="16sp"
                     android:textStyle="bold" />
@@ -208,7 +208,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="📍 Jl. Raya Manyar (Depan Halte Bus Trans Jatim)"
+                        android:text="ðŸ“ Jl. Raya Manyar (Depan Halte Bus Trans Jatim)"
                         android:textColor="@color/on_surface"
                         android:textSize="13sp"
                         android:textStyle="bold" />
@@ -235,7 +235,7 @@
                         android:layout_marginEnd="6dp"
                         android:layout_weight="1"
                         android:background="@drawable/bg_card_container"
-                        android:text="✕ Tolak"
+                        android:text="âœ• Tolak"
                         android:textAllCaps="false"
                         android:textColor="@color/on_surface"
                         android:textSize="13sp"
@@ -248,7 +248,7 @@
                         android:layout_marginStart="6dp"
                         android:layout_weight="1.4"
                         android:background="@drawable/bg_btn_primary"
-                        android:text="✓ Terima Tebengan"
+                        android:text="âœ“ Terima Tebengan"
                         android:textAllCaps="false"
                         android:textColor="@color/on_primary"
                         android:textSize="13sp"
@@ -258,5 +258,5 @@
         </LinearLayout>
     </ScrollView>
 
-    <include layout="@layout/layout_bottom_nav" />
+    <include android:id="@+id/bottomNav" layout="@layout/layout_bottom_nav" />
 </LinearLayout>

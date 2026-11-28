@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_stack" />
+    <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -34,7 +34,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:gravity="center"
-                    android:text="● 1. Profil"
+                    android:text="â— 1. Profil"
                     android:textColor="@color/primary_container"
                     android:textSize="12sp"
                     android:textStyle="bold" />
@@ -45,7 +45,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:gravity="center"
-                    android:text="○ 2. KTM ITATS"
+                    android:text="â—‹ 2. KTM ITATS"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp" />
 
@@ -55,7 +55,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:gravity="center"
-                    android:text="○ 3. Validasi"
+                    android:text="â—‹ 3. Validasi"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="12sp" />
             </LinearLayout>
@@ -207,7 +207,7 @@
                     android:layout_height="52dp"
                     android:layout_marginTop="18dp"
                     android:background="@drawable/bg_btn_primary"
-                    android:text="Lanjut Unggah Foto KTM →"
+                    android:text="Lanjut Unggah Foto KTM â†’"
                     android:textAllCaps="false"
                     android:textColor="@color/on_primary"
                     android:textSize="15sp"

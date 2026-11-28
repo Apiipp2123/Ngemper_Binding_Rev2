@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_tab" />
+    <include android:id="@+id/headerTab" layout="@layout/layout_header_tab" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -46,7 +46,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="● Solidaritas Kampus ITATS • Patungan BBM"
+                        android:text="â— Solidaritas Kampus ITATS â€¢ Patungan BBM"
                         android:textColor="@color/on_surface_variant"
                         android:textSize="11sp" />
                 </LinearLayout>
@@ -57,7 +57,7 @@
                     android:background="@drawable/bg_pill_white"
                     android:paddingHorizontal="10dp"
                     android:paddingVertical="5dp"
-                    android:text="⛽ Hemat 60%"
+                    android:text="â›½ Hemat 60%"
                     android:textColor="@color/primary"
                     android:textSize="11sp"
                     android:textStyle="bold" />
@@ -109,7 +109,7 @@
                         android:background="@drawable/bg_pill_accepted"
                         android:paddingHorizontal="10dp"
                         android:paddingVertical="4dp"
-                        android:text="● Menunggu Jemputan"
+                        android:text="â— Menunggu Jemputan"
                         android:textColor="@color/status_accepted_text"
                         android:textSize="11sp"
                         android:textStyle="bold" />
@@ -125,7 +125,7 @@
                         android:background="@drawable/bg_pill_neutral"
                         android:paddingHorizontal="10dp"
                         android:paddingVertical="4dp"
-                        android:text="🕒 15 Menit Lagi"
+                        android:text="ðŸ•’ 15 Menit Lagi"
                         android:textColor="@color/primary_container"
                         android:textSize="11sp"
                         android:textStyle="bold" />
@@ -148,7 +148,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Ahmad Fauzi ✓"
+                            android:text="Ahmad Fauzi âœ“"
                             android:textColor="@color/on_surface"
                             android:textSize="15sp"
                             android:textStyle="bold" />
@@ -156,7 +156,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Teknik Informatika '22 • ★ 4.9"
+                            android:text="Teknik Informatika '22 â€¢ â˜… 4.9"
                             android:textColor="@color/on_surface_variant"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -188,7 +188,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="10dp"
-                    android:text="🟢 Halte Rungkut Asri  →  📍 Gerbang Utama ITATS Sukolilo"
+                    android:text="ðŸŸ¢ Halte Rungkut Asri  â†’  ðŸ“ Gerbang Utama ITATS Sukolilo"
                     android:textColor="@color/on_surface"
                     android:textSize="13sp"
                     android:textStyle="bold" />
@@ -206,7 +206,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="Patungan BBM • 1 Kursi Reserved"
+                        android:text="Patungan BBM â€¢ 1 Kursi Reserved"
                         android:textColor="@color/primary"
                         android:textSize="12sp"
                         android:textStyle="bold" />
@@ -279,7 +279,7 @@
                     android:background="@drawable/bg_input"
                     android:gravity="center_vertical"
                     android:paddingHorizontal="12dp"
-                    android:text="🟢 Halte Rungkut Asri (Ketuk untuk pilih di peta)"
+                    android:text="ðŸŸ¢ Halte Rungkut Asri (Ketuk untuk pilih di peta)"
                     android:textColor="@color/on_surface"
                     android:textSize="13sp" />
 
@@ -290,7 +290,7 @@
                     android:background="@drawable/bg_card_container"
                     android:gravity="center_vertical"
                     android:paddingHorizontal="12dp"
-                    android:text="🎓 Tujuan: Kampus ITATS Surabaya (Sukolilo)"
+                    android:text="ðŸŽ“ Tujuan: Kampus ITATS Surabaya (Sukolilo)"
                     android:textColor="@color/primary_container"
                     android:textSize="13sp"
                     android:textStyle="bold" />
@@ -301,7 +301,7 @@
                     android:layout_height="50dp"
                     android:layout_marginTop="12dp"
                     android:background="@drawable/bg_btn_primary"
-                    android:text="🔍 Cari Tebengan Sekarang"
+                    android:text="ðŸ” Cari Tebengan Sekarang"
                     android:textAllCaps="false"
                     android:textColor="@color/on_primary"
                     android:textSize="14sp"
@@ -357,7 +357,7 @@
                         android:background="@drawable/bg_pill_neutral"
                         android:paddingHorizontal="8dp"
                         android:paddingVertical="3dp"
-                        android:text="Motor • 07:20 WIB"
+                        android:text="Motor â€¢ 07:20 WIB"
                         android:textColor="@color/primary_container"
                         android:textSize="11sp"
                         android:textStyle="bold" />
@@ -395,7 +395,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Bayu Pratama ✓"
+                            android:text="Bayu Pratama âœ“"
                             android:textColor="@color/on_surface"
                             android:textSize="15sp"
                             android:textStyle="bold" />
@@ -403,7 +403,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Teknik Mesin '21 • Yamaha NMAX"
+                            android:text="Teknik Mesin '21 â€¢ Yamaha NMAX"
                             android:textColor="@color/on_surface_variant"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -430,7 +430,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="Terminal Joyoboyo → ITATS Sukolilo"
+                        android:text="Terminal Joyoboyo â†’ ITATS Sukolilo"
                         android:textColor="@color/on_surface"
                         android:textSize="12sp" />
 
@@ -470,7 +470,7 @@
                         android:background="@drawable/bg_pill_accepted"
                         android:paddingHorizontal="8dp"
                         android:paddingVertical="3dp"
-                        android:text="Mobil (AC) • 07:30 WIB"
+                        android:text="Mobil (AC) â€¢ 07:30 WIB"
                         android:textColor="@color/status_accepted_text"
                         android:textSize="11sp"
                         android:textStyle="bold" />
@@ -508,7 +508,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Dinda Kirana ✓"
+                            android:text="Dinda Kirana âœ“"
                             android:textColor="@color/on_surface"
                             android:textSize="15sp"
                             android:textStyle="bold" />
@@ -516,7 +516,7 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="Arsitektur '20 • Avanza Putih"
+                            android:text="Arsitektur '20 â€¢ Avanza Putih"
                             android:textColor="@color/on_surface_variant"
                             android:textSize="12sp" />
                     </LinearLayout>
@@ -543,7 +543,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="Stasiun Gubeng → ITATS Sukolilo"
+                        android:text="Stasiun Gubeng â†’ ITATS Sukolilo"
                         android:textColor="@color/on_surface"
                         android:textSize="12sp" />
 
@@ -563,5 +563,5 @@
         </LinearLayout>
     </ScrollView>
 
-    <include layout="@layout/layout_bottom_nav" />
+    <include android:id="@+id/bottomNav" layout="@layout/layout_bottom_nav" />
 </LinearLayout>

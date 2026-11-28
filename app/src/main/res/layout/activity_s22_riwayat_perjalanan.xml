@@ -6,7 +6,7 @@
     android:background="@color/surface"
     android:orientation="vertical">
 
-    <include layout="@layout/layout_header_tab" />
+    <include android:id="@+id/headerTab" layout="@layout/layout_header_tab" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -31,7 +31,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="RIWAYAT PERJALANAN • S22"
+                    android:text="RIWAYAT PERJALANAN â€¢ S22"
                     android:textColor="@color/on_primary_container"
                     android:textSize="10sp"
                     android:textStyle="bold" />
@@ -106,7 +106,7 @@
                         android:background="@drawable/bg_pill_active"
                         android:paddingHorizontal="8dp"
                         android:paddingVertical="3dp"
-                        android:text="✓ Selesai"
+                        android:text="âœ“ Selesai"
                         android:textColor="@color/status_completed_text"
                         android:textSize="10sp"
                         android:textStyle="bold" />
@@ -116,7 +116,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:text="Kebraon (Pom Bensin) → Kampus ITATS Gedung D"
+                    android:text="Kebraon (Pom Bensin) â†’ Kampus ITATS Gedung D"
                     android:textColor="@color/on_surface"
                     android:textSize="13sp"
                     android:textStyle="bold" />
@@ -134,7 +134,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="Rizky Ananda • Informatika '21"
+                        android:text="Rizky Ananda â€¢ Informatika '21"
                         android:textColor="@color/on_surface"
                         android:textSize="12sp"
                         android:textStyle="bold" />
@@ -154,7 +154,7 @@
                     android:layout_height="wrap_content"
                     android:layout_gravity="end"
                     android:layout_marginTop="8dp"
-                    android:text="Nebeng Lagi →"
+                    android:text="Nebeng Lagi â†’"
                     android:textColor="@color/primary_container"
                     android:textSize="12sp"
                     android:textStyle="bold" />
@@ -188,7 +188,7 @@
                         android:background="@drawable/bg_pill_active"
                         android:paddingHorizontal="8dp"
                         android:paddingVertical="3dp"
-                        android:text="✓ Selesai"
+                        android:text="âœ“ Selesai"
                         android:textColor="@color/status_completed_text"
                         android:textSize="10sp"
                         android:textStyle="bold" />
@@ -198,7 +198,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:text="Kampus ITATS (Kantin Belakang) → Rungkut Madya"
+                    android:text="Kampus ITATS (Kantin Belakang) â†’ Rungkut Madya"
                     android:textColor="@color/on_surface"
                     android:textSize="13sp"
                     android:textStyle="bold" />
@@ -216,7 +216,7 @@
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
-                        android:text="Dinda Larasati • Teknik Industri '23"
+                        android:text="Dinda Larasati â€¢ Teknik Industri '23"
                         android:textColor="@color/on_surface"
                         android:textSize="12sp"
                         android:textStyle="bold" />
@@ -236,7 +236,7 @@
                     android:layout_height="wrap_content"
                     android:layout_gravity="end"
                     android:layout_marginTop="8dp"
-                    android:text="Nebeng Lagi →"
+                    android:text="Nebeng Lagi â†’"
                     android:textColor="@color/primary_container"
                     android:textSize="12sp"
                     android:textStyle="bold" />
@@ -270,7 +270,7 @@
                         android:background="@drawable/bg_pill_danger"
                         android:paddingHorizontal="8dp"
                         android:paddingVertical="3dp"
-                        android:text="✕ Dibatalkan"
+                        android:text="âœ• Dibatalkan"
                         android:textColor="@color/status_cancelled_text"
                         android:textSize="10sp"
                         android:textStyle="bold" />
@@ -280,7 +280,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:text="Waru Sidoarjo (Purabaya) → Kampus ITATS Gedung Utama"
+                    android:text="Waru Sidoarjo (Purabaya) â†’ Kampus ITATS Gedung Utama"
                     android:textColor="@color/on_surface_variant"
                     android:textSize="13sp" />
 
@@ -290,12 +290,12 @@
                     android:layout_marginTop="6dp"
                     android:background="@drawable/bg_btn_danger_soft"
                     android:padding="8dp"
-                    android:text="Alasan: Ada jam kuliah dadakan dibatalkan oleh dosen • Bebas Denda"
+                    android:text="Alasan: Ada jam kuliah dadakan dibatalkan oleh dosen â€¢ Bebas Denda"
                     android:textColor="@color/on_error_container"
                     android:textSize="11sp" />
             </LinearLayout>
         </LinearLayout>
     </ScrollView>
 
-    <include layout="@layout/layout_bottom_nav" />
+    <include android:id="@+id/bottomNav" layout="@layout/layout_bottom_nav" />
 </LinearLayout>

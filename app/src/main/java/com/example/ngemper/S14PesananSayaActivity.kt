@@ -2,23 +2,27 @@ package com.example.ngemper
 
 import android.content.Intent
 import android.os.Bundle
-import android.view.View
+import com.example.ngemper.databinding.ActivityS14PesananSayaBinding
 
 class S14PesananSayaActivity : BaseNgemperActivity() {
+
+    private lateinit var binding: ActivityS14PesananSayaBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_s14_pesanan_saya)
-        setupInsets()
-        setupTabHeader(isDriverMode = false)
-        setupBottomNav(R.id.navPesanan)
+        binding = ActivityS14PesananSayaBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setupInsets(binding.main)
+        setupTabHeader(binding.headerTab, isDriverMode = false)
+        setupBottomNav(binding.bottomNav, R.id.navPesanan)
 
-        findViewById<View>(R.id.btnTabRiwayat).setOnClickListener {
+        binding.btnTabRiwayat.setOnClickListener {
             startActivity(Intent(this, S22RiwayatPerjalananActivity::class.java))
         }
-        findViewById<View>(R.id.btnBatalkanPesanan).setOnClickListener {
+        binding.btnBatalkanPesanan.setOnClickListener {
             startActivity(Intent(this, S16PembatalanPesananActivity::class.java))
         }
-        findViewById<View>(R.id.btnLihatStatusLive).setOnClickListener {
+        binding.btnLihatStatusLive.setOnClickListener {
             startActivity(Intent(this, S15StatusPesananActivity::class.java))
         }
     }

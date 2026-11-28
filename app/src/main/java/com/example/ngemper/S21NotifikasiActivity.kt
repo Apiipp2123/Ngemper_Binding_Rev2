@@ -2,26 +2,30 @@ package com.example.ngemper
 
 import android.content.Intent
 import android.os.Bundle
-import android.view.View
+import com.example.ngemper.databinding.ActivityS21NotifikasiBinding
 
 class S21NotifikasiActivity : BaseNgemperActivity() {
+
+    private lateinit var binding: ActivityS21NotifikasiBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_s21_notifikasi)
-        setupInsets()
-        setupTabHeader(isDriverMode = false)
-        setupBottomNav(R.id.navNotifikasi)
+        binding = ActivityS21NotifikasiBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setupInsets(binding.main)
+        setupTabHeader(binding.headerTab, isDriverMode = false)
+        setupBottomNav(binding.bottomNav, R.id.navNotifikasi)
 
-        findViewById<View>(R.id.cardNotifDiterima).setOnClickListener {
+        binding.cardNotifDiterima.setOnClickListener {
             startActivity(Intent(this, S15StatusPesananActivity::class.java))
         }
-        findViewById<View>(R.id.cardNotifPermintaan).setOnClickListener {
+        binding.cardNotifPermintaan.setOnClickListener {
             startActivity(Intent(this, S19PermintaanMasukActivity::class.java))
         }
-        findViewById<View>(R.id.cardNotifVerifikasi).setOnClickListener {
+        binding.cardNotifVerifikasi.setOnClickListener {
             startActivity(Intent(this, S06StatusVerifikasiActivity::class.java))
         }
-        findViewById<View>(R.id.cardNotifPengingat).setOnClickListener {
+        binding.cardNotifPengingat.setOnClickListener {
             startActivity(Intent(this, S14PesananSayaActivity::class.java))
         }
     }

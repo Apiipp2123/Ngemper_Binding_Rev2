@@ -2,35 +2,39 @@ package com.example.ngemper
 
 import android.content.Intent
 import android.os.Bundle
-import android.view.View
+import com.example.ngemper.databinding.ActivityS08BerandaPengemudiBinding
 
 class S08BerandaPengemudiActivity : BaseNgemperActivity() {
+
+    private lateinit var binding: ActivityS08BerandaPengemudiBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_s08_beranda_pengemudi)
-        setupInsets()
-        setupTabHeader(isDriverMode = true)
-        setupBottomNav(R.id.navBeranda)
+        binding = ActivityS08BerandaPengemudiBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setupInsets(binding.main)
+        setupTabHeader(binding.headerTab, isDriverMode = true)
+        setupBottomNav(binding.bottomNav, R.id.navBeranda)
 
-        findViewById<View>(R.id.btnAturKendaraan).setOnClickListener {
+        binding.btnAturKendaraan.setOnClickListener {
             startActivity(Intent(this, S20KelolaKendaraanActivity::class.java))
         }
-        findViewById<View>(R.id.cardKendaraanPengemudi).setOnClickListener {
+        binding.cardKendaraanPengemudi.setOnClickListener {
             startActivity(Intent(this, S20KelolaKendaraanActivity::class.java))
         }
-        findViewById<View>(R.id.btnKelolaTawaran).setOnClickListener {
+        binding.btnKelolaTawaran.setOnClickListener {
             startActivity(Intent(this, S18KelolaTawaranActivity::class.java))
         }
-        findViewById<View>(R.id.cardTawaranBerjalan).setOnClickListener {
+        binding.cardTawaranBerjalan.setOnClickListener {
             startActivity(Intent(this, S18KelolaTawaranActivity::class.java))
         }
-        findViewById<View>(R.id.tvLihatPermintaan).setOnClickListener {
+        binding.tvLihatPermintaan.setOnClickListener {
             startActivity(Intent(this, S19PermintaanMasukActivity::class.java))
         }
-        findViewById<View>(R.id.cardPermintaan1).setOnClickListener {
+        binding.cardPermintaan1.setOnClickListener {
             startActivity(Intent(this, S19PermintaanMasukActivity::class.java))
         }
-        findViewById<View>(R.id.btnBuatTawaranBaru).setOnClickListener {
+        binding.btnBuatTawaranBaru.setOnClickListener {
             startActivity(Intent(this, S17TawarkanTebenganActivity::class.java))
         }
     }

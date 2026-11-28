@@ -2,22 +2,26 @@ package com.example.ngemper
 
 import android.content.Intent
 import android.os.Bundle
-import android.view.View
+import com.example.ngemper.databinding.ActivityS24KesalahanOfflineBinding
 
 class S24KesalahanOfflineActivity : BaseNgemperActivity() {
+
+    private lateinit var binding: ActivityS24KesalahanOfflineBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_s24_kesalahan_offline)
-        setupInsets()
-        setupStackHeader("Pusat Bantuan & Offline")
+        binding = ActivityS24KesalahanOfflineBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setupInsets(binding.main)
+        setupStackHeader(binding.headerStack, "Pusat Bantuan & Offline")
 
-        findViewById<View>(R.id.tabVerifikasiAkun).setOnClickListener {
+        binding.tabVerifikasiAkun.setOnClickListener {
             startActivity(Intent(this, S05UnggahKtmActivity::class.java))
         }
-        findViewById<View>(R.id.btnHubungkanKembali).setOnClickListener {
+        binding.btnHubungkanKembali.setOnClickListener {
             startActivity(Intent(this, S07BerandaPenumpangActivity::class.java))
         }
-        findViewById<View>(R.id.btnBukaPesananOffline).setOnClickListener {
+        binding.btnBukaPesananOffline.setOnClickListener {
             startActivity(Intent(this, S14PesananSayaActivity::class.java))
         }
     }

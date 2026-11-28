@@ -26,7 +26,7 @@
                 android:background="@drawable/bg_pill_neutral"
                 android:paddingHorizontal="12dp"
                 android:paddingVertical="6dp"
-                android:text="● ITATS MOBILITY NETWORK"
+                android:text="â— ITATS MOBILITY NETWORK"
                 android:textColor="@color/primary"
                 android:textSize="10sp"
                 android:textStyle="bold" />
@@ -42,7 +42,7 @@
                 android:background="@drawable/bg_pill_gold"
                 android:paddingHorizontal="10dp"
                 android:paddingVertical="5dp"
-                android:text="✓ KTM Verified"
+                android:text="âœ“ KTM Verified"
                 android:textColor="@color/on_secondary_container"
                 android:textSize="10sp"
                 android:textStyle="bold" />
@@ -223,7 +223,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="TI • TM • TS  —  420+ Mahasiswa aktif menebeng"
+                android:text="TI â€¢ TM â€¢ TS  â€”  420+ Mahasiswa aktif menebeng"
                 android:textColor="@color/primary_container"
                 android:textSize="12sp"
                 android:textStyle="bold" />
@@ -248,7 +248,7 @@
             android:layout_height="44dp"
             android:layout_marginTop="8dp"
             android:gravity="center"
-            android:text="Pelajari Cara Kerja (Mode Tamu) →"
+            android:text="Pelajari Cara Kerja (Mode Tamu) â†’"
             android:textColor="@color/primary"
             android:textSize="14sp"
             android:textStyle="bold" />

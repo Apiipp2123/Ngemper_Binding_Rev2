@@ -2,25 +2,29 @@ package com.example.ngemper
 
 import android.content.Intent
 import android.os.Bundle
-import android.view.View
+import com.example.ngemper.databinding.ActivityS06StatusVerifikasiBinding
 
 class S06StatusVerifikasiActivity : BaseNgemperActivity() {
+
+    private lateinit var binding: ActivityS06StatusVerifikasiBinding
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        setContentView(R.layout.activity_s06_status_verifikasi)
-        setupInsets()
-        setupStackHeader("Status Verifikasi Akun")
+        binding = ActivityS06StatusVerifikasiBinding.inflate(layoutInflater)
+        setContentView(binding.root)
+        setupInsets(binding.main)
+        setupStackHeader(binding.headerStack, "Status Verifikasi Akun")
 
-        findViewById<View>(R.id.btnEksplorasiTamu).setOnClickListener {
+        binding.btnEksplorasiTamu.setOnClickListener {
             startActivity(Intent(this, S07BerandaPenumpangActivity::class.java))
         }
-        findViewById<View>(R.id.btnPeriksaData).setOnClickListener {
+        binding.btnPeriksaData.setOnClickListener {
             startActivity(Intent(this, S04BiodataProfilActivity::class.java))
         }
-        findViewById<View>(R.id.stepTab1).setOnClickListener {
+        binding.stepTab1.setOnClickListener {
             startActivity(Intent(this, S04BiodataProfilActivity::class.java))
         }
-        findViewById<View>(R.id.stepTab2).setOnClickListener {
+        binding.stepTab2.setOnClickListener {
             startActivity(Intent(this, S05UnggahKtmActivity::class.java))
         }
     }
