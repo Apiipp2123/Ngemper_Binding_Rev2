@@ -1,301 +1,301 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/main"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="@color/surface"
-    android:orientation="vertical">
+ android:id="@+id/main"
+ android:layout_width="match_parent"
+ android:layout_height="match_parent"
+ android:background="@color/surface"
+ android:orientation="vertical">
 
-    <include android:id="@+id/headerTab" layout="@layout/layout_header_tab" />
+ <include android:id="@+id/headerTab" layout="@layout/layout_header_tab" />
 
-    <ScrollView
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:fillViewport="true">
+ <ScrollView
+ android:layout_width="match_parent"
+ android:layout_height="0dp"
+ android:layout_weight="1"
+ android:fillViewport="true">
 
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="16dp">
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:orientation="vertical"
+ android:padding="16dp">
 
-            <!-- Monthly Saving Card -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="@drawable/bg_hero_navy"
-                android:orientation="vertical"
-                android:padding="16dp">
+ <!-- Monthly Saving Card -->
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:background="@drawable/bg_hero_navy"
+ android:orientation="vertical"
+ android:padding="16dp">
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="RIWAYAT PERJALANAN â€¢ S22"
-                    android:textColor="@color/on_primary_container"
-                    android:textSize="10sp"
-                    android:textStyle="bold" />
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:text="RIWAYAT PERJALANAN | S22"
+ android:textColor="@color/on_primary_container"
+ android:textSize="10sp"
+ android:textStyle="bold" />
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:text="Rp 142.000 terhemat bulan ini"
-                    android:textColor="@color/secondary_container"
-                    android:textSize="20sp"
-                    android:textStyle="bold" />
-            </LinearLayout>
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="4dp"
+ android:text="Rp 142.000 terhemat bulan ini"
+ android:textColor="@color/secondary_container"
+ android:textSize="20sp"
+ android:textStyle="bold" />
+ </LinearLayout>
 
-            <!-- Tabs: Pesanan Aktif (S14) / Riwayat Selesai (S22) -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="44dp"
-                android:layout_marginTop="12dp"
-                android:background="@drawable/bg_card_container"
-                android:orientation="horizontal"
-                android:padding="4dp">
+ <!-- Tabs: Pesanan Aktif (S14) / Riwayat Selesai (S22) -->
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="44dp"
+ android:layout_marginTop="12dp"
+ android:background="@drawable/bg_card_container"
+ android:orientation="horizontal"
+ android:padding="4dp">
 
-                <TextView
-                    android:id="@+id/btnTabAktif"
-                    android:layout_width="0dp"
-                    android:layout_height="match_parent"
-                    android:layout_weight="1"
-                    android:gravity="center"
-                    android:text="Pesanan Aktif (1)"
-                    android:textColor="@color/on_surface_variant"
-                    android:textSize="12sp"
-                    android:textStyle="bold" />
+ <TextView
+ android:id="@+id/btnTabAktif"
+ android:layout_width="0dp"
+ android:layout_height="match_parent"
+ android:layout_weight="1"
+ android:gravity="center"
+ android:text="Pesanan Aktif (1)"
+ android:textColor="@color/on_surface_variant"
+ android:textSize="12sp"
+ android:textStyle="bold" />
 
-                <TextView
-                    android:layout_width="0dp"
-                    android:layout_height="match_parent"
-                    android:layout_weight="1"
-                    android:background="@drawable/bg_card_white"
-                    android:gravity="center"
-                    android:text="Riwayat Selesai (18)"
-                    android:textColor="@color/primary_container"
-                    android:textSize="12sp"
-                    android:textStyle="bold" />
-            </LinearLayout>
+ <TextView
+ android:layout_width="0dp"
+ android:layout_height="match_parent"
+ android:layout_weight="1"
+ android:background="@drawable/bg_card_white"
+ android:gravity="center"
+ android:text="Riwayat Selesai (18)"
+ android:textColor="@color/primary_container"
+ android:textSize="12sp"
+ android:textStyle="bold" />
+ </LinearLayout>
 
-            <!-- History Card 1: Completed -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:background="@drawable/bg_card_white"
-                android:orientation="vertical"
-                android:padding="14dp">
+ <!-- History Card 1: Completed -->
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="12dp"
+ android:background="@drawable/bg_card_white"
+ android:orientation="vertical"
+ android:padding="14dp">
 
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal">
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:orientation="horizontal">
 
-                    <TextView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="14 Nov 2026, 07:15 WIB"
-                        android:textColor="@color/on_surface_variant"
-                        android:textSize="11sp" />
+ <TextView
+ android:layout_width="0dp"
+ android:layout_height="wrap_content"
+ android:layout_weight="1"
+ android:text="14 Nov 2026, 07:15 WIB"
+ android:textColor="@color/on_surface_variant"
+ android:textSize="11sp" />
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:background="@drawable/bg_pill_active"
-                        android:paddingHorizontal="8dp"
-                        android:paddingVertical="3dp"
-                        android:text="âœ“ Selesai"
-                        android:textColor="@color/status_completed_text"
-                        android:textSize="10sp"
-                        android:textStyle="bold" />
-                </LinearLayout>
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:background="@drawable/bg_pill_active"
+ android:paddingHorizontal="8dp"
+ android:paddingVertical="3dp"
+ android:text="Selesai"
+ android:textColor="@color/status_completed_text"
+ android:textSize="10sp"
+ android:textStyle="bold" />
+ </LinearLayout>
 
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:text="Kebraon (Pom Bensin) â†’ Kampus ITATS Gedung D"
-                    android:textColor="@color/on_surface"
-                    android:textSize="13sp"
-                    android:textStyle="bold" />
+ <TextView
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="8dp"
+ android:text="Kebraon (Pom Bensin) -> Kampus ITATS Gedung D"
+ android:textColor="@color/on_surface"
+ android:textSize="13sp"
+ android:textStyle="bold" />
 
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:background="@drawable/bg_card_soft"
-                    android:gravity="center_vertical"
-                    android:orientation="horizontal"
-                    android:padding="10dp">
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="8dp"
+ android:background="@drawable/bg_card_soft"
+ android:gravity="center_vertical"
+ android:orientation="horizontal"
+ android:padding="10dp">
 
-                    <TextView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="Rizky Ananda â€¢ Informatika '21"
-                        android:textColor="@color/on_surface"
-                        android:textSize="12sp"
-                        android:textStyle="bold" />
+ <TextView
+ android:layout_width="0dp"
+ android:layout_height="wrap_content"
+ android:layout_weight="1"
+ android:text="Rizky Ananda | Informatika '21"
+ android:textColor="@color/on_surface"
+ android:textSize="12sp"
+ android:textStyle="bold" />
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Rp 8.000"
-                        android:textColor="@color/primary_container"
-                        android:textSize="13sp"
-                        android:textStyle="bold" />
-                </LinearLayout>
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:text="Rp 8.000"
+ android:textColor="@color/primary_container"
+ android:textSize="13sp"
+ android:textStyle="bold" />
+ </LinearLayout>
 
-                <TextView
-                    android:id="@+id/btnNebengLagi1"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="end"
-                    android:layout_marginTop="8dp"
-                    android:text="Nebeng Lagi â†’"
-                    android:textColor="@color/primary_container"
-                    android:textSize="12sp"
-                    android:textStyle="bold" />
-            </LinearLayout>
+ <TextView
+ android:id="@+id/btnNebengLagi1"
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:layout_gravity="end"
+ android:layout_marginTop="8dp"
+ android:text="Nebeng Lagi ->"
+ android:textColor="@color/primary_container"
+ android:textSize="12sp"
+ android:textStyle="bold" />
+ </LinearLayout>
 
-            <!-- History Card 2: Completed -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
-                android:background="@drawable/bg_card_white"
-                android:orientation="vertical"
-                android:padding="14dp">
+ <!-- History Card 2: Completed -->
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="10dp"
+ android:background="@drawable/bg_card_white"
+ android:orientation="vertical"
+ android:padding="14dp">
 
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal">
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:orientation="horizontal">
 
-                    <TextView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="12 Nov 2026, 16:30 WIB"
-                        android:textColor="@color/on_surface_variant"
-                        android:textSize="11sp" />
+ <TextView
+ android:layout_width="0dp"
+ android:layout_height="wrap_content"
+ android:layout_weight="1"
+ android:text="12 Nov 2026, 16:30 WIB"
+ android:textColor="@color/on_surface_variant"
+ android:textSize="11sp" />
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:background="@drawable/bg_pill_active"
-                        android:paddingHorizontal="8dp"
-                        android:paddingVertical="3dp"
-                        android:text="âœ“ Selesai"
-                        android:textColor="@color/status_completed_text"
-                        android:textSize="10sp"
-                        android:textStyle="bold" />
-                </LinearLayout>
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:background="@drawable/bg_pill_active"
+ android:paddingHorizontal="8dp"
+ android:paddingVertical="3dp"
+ android:text="Selesai"
+ android:textColor="@color/status_completed_text"
+ android:textSize="10sp"
+ android:textStyle="bold" />
+ </LinearLayout>
 
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:text="Kampus ITATS (Kantin Belakang) â†’ Rungkut Madya"
-                    android:textColor="@color/on_surface"
-                    android:textSize="13sp"
-                    android:textStyle="bold" />
+ <TextView
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="8dp"
+ android:text="Kampus ITATS (Kantin Belakang) -> Rungkut Madya"
+ android:textColor="@color/on_surface"
+ android:textSize="13sp"
+ android:textStyle="bold" />
 
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:background="@drawable/bg_card_soft"
-                    android:gravity="center_vertical"
-                    android:orientation="horizontal"
-                    android:padding="10dp">
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="8dp"
+ android:background="@drawable/bg_card_soft"
+ android:gravity="center_vertical"
+ android:orientation="horizontal"
+ android:padding="10dp">
 
-                    <TextView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="Dinda Larasati â€¢ Teknik Industri '23"
-                        android:textColor="@color/on_surface"
-                        android:textSize="12sp"
-                        android:textStyle="bold" />
+ <TextView
+ android:layout_width="0dp"
+ android:layout_height="wrap_content"
+ android:layout_weight="1"
+ android:text="Dinda Larasati | Teknik Industri '23"
+ android:textColor="@color/on_surface"
+ android:textSize="12sp"
+ android:textStyle="bold" />
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Rp 6.000"
-                        android:textColor="@color/primary_container"
-                        android:textSize="13sp"
-                        android:textStyle="bold" />
-                </LinearLayout>
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:text="Rp 6.000"
+ android:textColor="@color/primary_container"
+ android:textSize="13sp"
+ android:textStyle="bold" />
+ </LinearLayout>
 
-                <TextView
-                    android:id="@+id/btnNebengLagi2"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_gravity="end"
-                    android:layout_marginTop="8dp"
-                    android:text="Nebeng Lagi â†’"
-                    android:textColor="@color/primary_container"
-                    android:textSize="12sp"
-                    android:textStyle="bold" />
-            </LinearLayout>
+ <TextView
+ android:id="@+id/btnNebengLagi2"
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:layout_gravity="end"
+ android:layout_marginTop="8dp"
+ android:text="Nebeng Lagi ->"
+ android:textColor="@color/primary_container"
+ android:textSize="12sp"
+ android:textStyle="bold" />
+ </LinearLayout>
 
-            <!-- History Card 3: Cancelled -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
-                android:background="@drawable/bg_card_white"
-                android:orientation="vertical"
-                android:padding="14dp">
+ <!-- History Card 3: Cancelled -->
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="10dp"
+ android:background="@drawable/bg_card_white"
+ android:orientation="vertical"
+ android:padding="14dp">
 
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal">
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:orientation="horizontal">
 
-                    <TextView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="10 Nov 2026, 06:45 WIB"
-                        android:textColor="@color/on_surface_variant"
-                        android:textSize="11sp" />
+ <TextView
+ android:layout_width="0dp"
+ android:layout_height="wrap_content"
+ android:layout_weight="1"
+ android:text="10 Nov 2026, 06:45 WIB"
+ android:textColor="@color/on_surface_variant"
+ android:textSize="11sp" />
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:background="@drawable/bg_pill_danger"
-                        android:paddingHorizontal="8dp"
-                        android:paddingVertical="3dp"
-                        android:text="âœ• Dibatalkan"
-                        android:textColor="@color/status_cancelled_text"
-                        android:textSize="10sp"
-                        android:textStyle="bold" />
-                </LinearLayout>
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:background="@drawable/bg_pill_danger"
+ android:paddingHorizontal="8dp"
+ android:paddingVertical="3dp"
+ android:text="Dibatalkan"
+ android:textColor="@color/status_cancelled_text"
+ android:textSize="10sp"
+ android:textStyle="bold" />
+ </LinearLayout>
 
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:text="Waru Sidoarjo (Purabaya) â†’ Kampus ITATS Gedung Utama"
-                    android:textColor="@color/on_surface_variant"
-                    android:textSize="13sp" />
+ <TextView
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="8dp"
+ android:text="Waru Sidoarjo (Purabaya) -> Kampus ITATS Gedung Utama"
+ android:textColor="@color/on_surface_variant"
+ android:textSize="13sp" />
 
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="6dp"
-                    android:background="@drawable/bg_btn_danger_soft"
-                    android:padding="8dp"
-                    android:text="Alasan: Ada jam kuliah dadakan dibatalkan oleh dosen â€¢ Bebas Denda"
-                    android:textColor="@color/on_error_container"
-                    android:textSize="11sp" />
-            </LinearLayout>
-        </LinearLayout>
-    </ScrollView>
+ <TextView
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="6dp"
+ android:background="@drawable/bg_btn_danger_soft"
+ android:padding="8dp"
+ android:text="Alasan: Ada jam kuliah dadakan dibatalkan oleh dosen | Bebas Denda"
+ android:textColor="@color/on_error_container"
+ android:textSize="11sp" />
+ </LinearLayout>
+ </LinearLayout>
+ </ScrollView>
 
-    <include android:id="@+id/bottomNav" layout="@layout/layout_bottom_nav" />
+ <include android:id="@+id/bottomNav" layout="@layout/layout_bottom_nav" />
 </LinearLayout>

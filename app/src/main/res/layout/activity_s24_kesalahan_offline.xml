@@ -1,237 +1,237 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/main"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="@color/surface"
-    android:orientation="vertical">
+ android:id="@+id/main"
+ android:layout_width="match_parent"
+ android:layout_height="match_parent"
+ android:background="@color/surface"
+ android:orientation="vertical">
 
-    <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
+ <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
 
-    <ScrollView
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:fillViewport="true">
+ <ScrollView
+ android:layout_width="match_parent"
+ android:layout_height="0dp"
+ android:layout_weight="1"
+ android:fillViewport="true">
 
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:gravity="center_horizontal"
-            android:orientation="vertical"
-            android:padding="16dp">
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:gravity="center_horizontal"
+ android:orientation="vertical"
+ android:padding="16dp">
 
-            <!-- State Tabs (S24) -->
-            <HorizontalScrollView
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:scrollbars="none">
+ <!-- State Tabs (S24) -->
+ <HorizontalScrollView
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:scrollbars="none">
 
-                <LinearLayout
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal">
+ <LinearLayout
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:orientation="horizontal">
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginEnd="6dp"
-                        android:background="@drawable/bg_pill_primary"
-                        android:paddingHorizontal="12dp"
-                        android:paddingVertical="6dp"
-                        android:text="Offline / Sinyal"
-                        android:textColor="@color/on_primary"
-                        android:textSize="11sp"
-                        android:textStyle="bold" />
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:layout_marginEnd="6dp"
+ android:background="@drawable/bg_pill_primary"
+ android:paddingHorizontal="12dp"
+ android:paddingVertical="6dp"
+ android:text="Offline / Sinyal"
+ android:textColor="@color/on_primary"
+ android:textSize="11sp"
+ android:textStyle="bold" />
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginEnd="6dp"
-                        android:background="@drawable/bg_pill_neutral"
-                        android:paddingHorizontal="12dp"
-                        android:paddingVertical="6dp"
-                        android:text="Server 500"
-                        android:textColor="@color/on_surface_variant"
-                        android:textSize="11sp" />
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:layout_marginEnd="6dp"
+ android:background="@drawable/bg_pill_neutral"
+ android:paddingHorizontal="12dp"
+ android:paddingVertical="6dp"
+ android:text="Server 500"
+ android:textColor="@color/on_surface_variant"
+ android:textSize="11sp" />
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginEnd="6dp"
-                        android:background="@drawable/bg_pill_neutral"
-                        android:paddingHorizontal="12dp"
-                        android:paddingVertical="6dp"
-                        android:text="Not Found 404"
-                        android:textColor="@color/on_surface_variant"
-                        android:textSize="11sp" />
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:layout_marginEnd="6dp"
+ android:background="@drawable/bg_pill_neutral"
+ android:paddingHorizontal="12dp"
+ android:paddingVertical="6dp"
+ android:text="Not Found 404"
+ android:textColor="@color/on_surface_variant"
+ android:textSize="11sp" />
 
-                    <TextView
-                        android:id="@+id/tabVerifikasiAkun"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:background="@drawable/bg_pill_neutral"
-                        android:paddingHorizontal="12dp"
-                        android:paddingVertical="6dp"
-                        android:text="Verifikasi Akun"
-                        android:textColor="@color/on_surface_variant"
-                        android:textSize="11sp" />
-                </LinearLayout>
-            </HorizontalScrollView>
+ <TextView
+ android:id="@+id/tabVerifikasiAkun"
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:background="@drawable/bg_pill_neutral"
+ android:paddingHorizontal="12dp"
+ android:paddingVertical="6dp"
+ android:text="Verifikasi Akun"
+ android:textColor="@color/on_surface_variant"
+ android:textSize="11sp" />
+ </LinearLayout>
+ </HorizontalScrollView>
 
-            <!-- Offline Status Graphic Card -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:background="@drawable/bg_card_white"
-                android:gravity="center"
-                android:orientation="vertical"
-                android:padding="20dp">
+ <!-- Offline Status Graphic Card -->
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="16dp"
+ android:background="@drawable/bg_card_white"
+ android:gravity="center"
+ android:orientation="vertical"
+ android:padding="20dp">
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:background="@drawable/bg_pill_waiting"
-                    android:paddingHorizontal="12dp"
-                    android:paddingVertical="5dp"
-                    android:text="âš¡ Mode Offline Aktif â€¢ S24"
-                    android:textColor="@color/status_waiting_text"
-                    android:textSize="11sp"
-                    android:textStyle="bold" />
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:background="@drawable/bg_pill_waiting"
+ android:paddingHorizontal="12dp"
+ android:paddingVertical="5dp"
+ android:text="Mode Offline Aktif | S24"
+ android:textColor="@color/status_waiting_text"
+ android:textSize="11sp"
+ android:textStyle="bold" />
 
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="12dp"
-                    android:gravity="center"
-                    android:text="Waduh, Sinyal Kampus Lagi Ngadat nih!"
-                    android:textColor="@color/primary_container"
-                    android:textSize="20sp"
-                    android:textStyle="bold" />
+ <TextView
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="12dp"
+ android:gravity="center"
+ android:text="Waduh, Sinyal Kampus Lagi Ngadat nih!"
+ android:textColor="@color/primary_container"
+ android:textSize="20sp"
+ android:textStyle="bold" />
 
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="6dp"
-                    android:gravity="center"
-                    android:text="Ngemper tidak dapat terhubung ke server. Data tebengan aktif terakhirmu tetap tersimpan aman di perangkat."
-                    android:textColor="@color/on_surface_variant"
-                    android:textSize="13sp" />
-            </LinearLayout>
+ <TextView
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="6dp"
+ android:gravity="center"
+ android:text="Ngemper tidak dapat terhubung ke server. Data tebengan aktif terakhirmu tetap tersimpan aman di perangkat."
+ android:textColor="@color/on_surface_variant"
+ android:textSize="13sp" />
+ </LinearLayout>
 
-            <!-- Cached Active Ride Snapshot -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:background="@drawable/bg_card_white"
-                android:orientation="vertical"
-                android:padding="16dp">
+ <!-- Cached Active Ride Snapshot -->
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="12dp"
+ android:background="@drawable/bg_card_white"
+ android:orientation="vertical"
+ android:padding="16dp">
 
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:orientation="horizontal">
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:orientation="horizontal">
 
-                    <TextView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="âœ“ Pesanan Aktifmu Tersimpan"
-                        android:textColor="@color/primary_container"
-                        android:textSize="13sp"
-                        android:textStyle="bold" />
+ <TextView
+ android:layout_width="0dp"
+ android:layout_height="wrap_content"
+ android:layout_weight="1"
+ android:text="Pesanan Aktifmu Tersimpan"
+ android:textColor="@color/primary_container"
+ android:textSize="13sp"
+ android:textStyle="bold" />
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:background="@drawable/bg_pill_gold"
-                        android:paddingHorizontal="8dp"
-                        android:paddingVertical="3dp"
-                        android:text="Tebengan Pagi"
-                        android:textColor="@color/on_secondary_container"
-                        android:textSize="10sp"
-                        android:textStyle="bold" />
-                </LinearLayout>
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:background="@drawable/bg_pill_gold"
+ android:paddingHorizontal="8dp"
+ android:paddingVertical="3dp"
+ android:text="Tebengan Pagi"
+ android:textColor="@color/on_secondary_container"
+ android:textSize="10sp"
+ android:textStyle="bold" />
+ </LinearLayout>
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="10dp"
-                    android:text="Ahmad Fauzi (Informatika '21)"
-                    android:textColor="@color/on_surface"
-                    android:textSize="15sp"
-                    android:textStyle="bold" />
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="10dp"
+ android:text="Ahmad Fauzi (Informatika '21)"
+ android:textColor="@color/on_surface"
+ android:textSize="15sp"
+ android:textStyle="bold" />
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Honda Vario 160 â€¢ L 4521 IT"
-                    android:textColor="@color/on_surface_variant"
-                    android:textSize="12sp" />
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:text="Honda Vario 160 | L 4521 IT"
+ android:textColor="@color/on_surface_variant"
+ android:textSize="12sp" />
 
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:background="@drawable/bg_card_soft"
-                    android:padding="10dp"
-                    android:text="ðŸ“ Jemput: Halte Merr Klampis (07:45 WIB)\nðŸŽ“ Tujuan: Gerbang Utama ITATS Surabaya"
-                    android:textColor="@color/on_surface"
-                    android:textSize="12sp" />
-            </LinearLayout>
+ <TextView
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="8dp"
+ android:background="@drawable/bg_card_soft"
+ android:padding="10dp"
+ android:text="Jemput: Halte Merr Klampis (07:45 WIB)\n Tujuan: Gerbang Utama ITATS Surabaya"
+ android:textColor="@color/on_surface"
+ android:textSize="12sp" />
+ </LinearLayout>
 
-            <!-- Action Buttons -->
-            <androidx.appcompat.widget.AppCompatButton
-                android:id="@+id/btnHubungkanKembali"
-                android:layout_width="match_parent"
-                android:layout_height="52dp"
-                android:layout_marginTop="16dp"
-                android:background="@drawable/bg_btn_primary"
-                android:text="â†» Coba Hubungkan Kembali"
-                android:textAllCaps="false"
-                android:textColor="@color/on_primary"
-                android:textSize="15sp"
-                android:textStyle="bold" />
+ <!-- Action Buttons -->
+ <androidx.appcompat.widget.AppCompatButton
+ android:id="@+id/btnHubungkanKembali"
+ android:layout_width="match_parent"
+ android:layout_height="52dp"
+ android:layout_marginTop="16dp"
+ android:background="@drawable/bg_btn_primary"
+ android:text="Coba Hubungkan Kembali"
+ android:textAllCaps="false"
+ android:textColor="@color/on_primary"
+ android:textSize="15sp"
+ android:textStyle="bold" />
 
-            <androidx.appcompat.widget.AppCompatButton
-                android:id="@+id/btnBukaPesananOffline"
-                android:layout_width="match_parent"
-                android:layout_height="48dp"
-                android:layout_marginTop="8dp"
-                android:background="@drawable/bg_card_container"
-                android:text="ðŸ§¾ Buka Data Pesanan Tersimpan (Offline)"
-                android:textAllCaps="false"
-                android:textColor="@color/primary_container"
-                android:textSize="13sp"
-                android:textStyle="bold" />
+ <androidx.appcompat.widget.AppCompatButton
+ android:id="@+id/btnBukaPesananOffline"
+ android:layout_width="match_parent"
+ android:layout_height="48dp"
+ android:layout_marginTop="8dp"
+ android:background="@drawable/bg_card_container"
+ android:text="Buka Data Pesanan Tersimpan (Offline)"
+ android:textAllCaps="false"
+ android:textColor="@color/primary_container"
+ android:textSize="13sp"
+ android:textStyle="bold" />
 
-            <!-- Helpdesk Banner -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:background="@drawable/bg_card_soft"
-                android:orientation="vertical"
-                android:padding="14dp">
+ <!-- Helpdesk Banner -->
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="16dp"
+ android:background="@drawable/bg_card_soft"
+ android:orientation="vertical"
+ android:padding="14dp">
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Kendala Teknis Kampus ITATS?"
-                    android:textColor="@color/primary_container"
-                    android:textSize="13sp"
-                    android:textStyle="bold" />
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:text="Kendala Teknis Kampus ITATS?"
+ android:textColor="@color/primary_container"
+ android:textSize="13sp"
+ android:textStyle="bold" />
 
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="2dp"
-                    android:text="Hubungi Helpdesk BAPSI atau Admin BEM Ngemper via WhatsApp resmi pendampingan transit."
-                    android:textColor="@color/on_surface_variant"
-                    android:textSize="12sp" />
-            </LinearLayout>
-        </LinearLayout>
-    </ScrollView>
+ <TextView
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="2dp"
+ android:text="Hubungi Helpdesk BAPSI atau Admin BEM Ngemper via WhatsApp resmi pendampingan transit."
+ android:textColor="@color/on_surface_variant"
+ android:textSize="12sp" />
+ </LinearLayout>
+ </LinearLayout>
+ </ScrollView>
 </LinearLayout>

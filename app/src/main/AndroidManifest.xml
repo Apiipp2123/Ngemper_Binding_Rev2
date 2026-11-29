@@ -13,10 +13,6 @@
         android:theme="@style/Theme.Ngemper">
 
         <activity
-            android:name=".MainActivity"
-            android:exported="false" />
-
-        <activity
             android:name=".S01OnboardingActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">

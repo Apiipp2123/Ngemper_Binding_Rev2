@@ -1,217 +1,217 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/main"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:background="@color/surface"
-    android:orientation="vertical">
+ android:id="@+id/main"
+ android:layout_width="match_parent"
+ android:layout_height="match_parent"
+ android:background="@color/surface"
+ android:orientation="vertical">
 
-    <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
+ <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
 
-    <ScrollView
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:fillViewport="true">
+ <ScrollView
+ android:layout_width="match_parent"
+ android:layout_height="0dp"
+ android:layout_weight="1"
+ android:fillViewport="true">
 
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:padding="16dp">
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:orientation="vertical"
+ android:padding="16dp">
 
-            <!-- Ringkasan Pesanan (S13) -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:background="@drawable/bg_card_white"
-                android:orientation="vertical"
-                android:padding="16dp">
+ <!-- Ringkasan Pesanan (S13) -->
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:background="@drawable/bg_card_white"
+ android:orientation="vertical"
+ android:padding="16dp">
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Ringkasan Tebengan â€¢ S13"
-                    android:textColor="@color/primary_container"
-                    android:textSize="16sp"
-                    android:textStyle="bold" />
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:text="Ringkasan Tebengan | S13"
+ android:textColor="@color/primary_container"
+ android:textSize="16sp"
+ android:textStyle="bold" />
 
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:text="Driver: Rizky Ananda (Honda Beat Street â€¢ L 3829 AB)"
-                    android:textColor="@color/on_surface"
-                    android:textSize="13sp"
-                    android:textStyle="bold" />
+ <TextView
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="8dp"
+ android:text="Driver: Rizky Ananda (Honda Beat Street | L 3829 AB)"
+ android:textColor="@color/on_surface"
+ android:textSize="13sp"
+ android:textStyle="bold" />
 
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:text="Rute: Halte Merr Mulyorejo â†’ Lobby Utama ITATS"
-                    android:textColor="@color/on_surface_variant"
-                    android:textSize="13sp" />
-            </LinearLayout>
+ <TextView
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="4dp"
+ android:text="Rute: Halte Merr Mulyorejo -> Lobby Utama ITATS"
+ android:textColor="@color/on_surface_variant"
+ android:textSize="13sp" />
+ </LinearLayout>
 
-            <!-- Rincian Patungan BBM -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:background="@drawable/bg_card_white"
-                android:orientation="vertical"
-                android:padding="16dp">
+ <!-- Rincian Patungan BBM -->
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="12dp"
+ android:background="@drawable/bg_card_white"
+ android:orientation="vertical"
+ android:padding="16dp">
 
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:gravity="center_vertical"
-                    android:orientation="horizontal">
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:gravity="center_vertical"
+ android:orientation="horizontal">
 
-                    <TextView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="Rincian Patungan BBM"
-                        android:textColor="@color/on_surface"
-                        android:textSize="15sp"
-                        android:textStyle="bold" />
+ <TextView
+ android:layout_width="0dp"
+ android:layout_height="wrap_content"
+ android:layout_weight="1"
+ android:text="Rincian Patungan BBM"
+ android:textColor="@color/on_surface"
+ android:textSize="15sp"
+ android:textStyle="bold" />
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:background="@drawable/bg_pill_waiting"
-                        android:paddingHorizontal="8dp"
-                        android:paddingVertical="3dp"
-                        android:text="Solidaritas ITATS"
-                        android:textColor="@color/on_secondary_fixed"
-                        android:textSize="10sp"
-                        android:textStyle="bold" />
-                </LinearLayout>
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:background="@drawable/bg_pill_waiting"
+ android:paddingHorizontal="8dp"
+ android:paddingVertical="3dp"
+ android:text="Solidaritas ITATS"
+ android:textColor="@color/on_secondary_fixed"
+ android:textSize="10sp"
+ android:textStyle="bold" />
+ </LinearLayout>
 
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="10dp"
-                    android:orientation="horizontal">
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="10dp"
+ android:orientation="horizontal">
 
-                    <TextView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="Patungan Biaya BBM (Pertalite)"
-                        android:textColor="@color/on_surface_variant"
-                        android:textSize="13sp" />
+ <TextView
+ android:layout_width="0dp"
+ android:layout_height="wrap_content"
+ android:layout_weight="1"
+ android:text="Patungan Biaya BBM (Pertalite)"
+ android:textColor="@color/on_surface_variant"
+ android:textSize="13sp" />
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Rp 6.000"
-                        android:textColor="@color/on_surface"
-                        android:textSize="13sp"
-                        android:textStyle="bold" />
-                </LinearLayout>
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:text="Rp 6.000"
+ android:textColor="@color/on_surface"
+ android:textSize="13sp"
+ android:textStyle="bold" />
+ </LinearLayout>
 
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="6dp"
-                    android:orientation="horizontal">
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="6dp"
+ android:orientation="horizontal">
 
-                    <TextView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="Biaya Operasional / Admin"
-                        android:textColor="@color/on_surface_variant"
-                        android:textSize="13sp" />
+ <TextView
+ android:layout_width="0dp"
+ android:layout_height="wrap_content"
+ android:layout_weight="1"
+ android:text="Biaya Operasional / Admin"
+ android:textColor="@color/on_surface_variant"
+ android:textSize="13sp" />
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Gratis (Rp 0)"
-                        android:textColor="@color/status_active"
-                        android:textSize="13sp"
-                        android:textStyle="bold" />
-                </LinearLayout>
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:text="Gratis (Rp 0)"
+ android:textColor="@color/status_active"
+ android:textSize="13sp"
+ android:textStyle="bold" />
+ </LinearLayout>
 
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="10dp"
-                    android:orientation="horizontal">
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="10dp"
+ android:orientation="horizontal">
 
-                    <TextView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_weight="1"
-                        android:text="Total Patungan Tunai"
-                        android:textColor="@color/on_surface"
-                        android:textSize="14sp"
-                        android:textStyle="bold" />
+ <TextView
+ android:layout_width="0dp"
+ android:layout_height="wrap_content"
+ android:layout_weight="1"
+ android:text="Total Patungan Tunai"
+ android:textColor="@color/on_surface"
+ android:textSize="14sp"
+ android:textStyle="bold" />
 
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:text="Rp 6.000 / orang"
-                        android:textColor="@color/primary"
-                        android:textSize="17sp"
-                        android:textStyle="bold" />
-                </LinearLayout>
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:text="Rp 6.000 / orang"
+ android:textColor="@color/primary"
+ android:textSize="17sp"
+ android:textStyle="bold" />
+ </LinearLayout>
 
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="12dp"
-                    android:background="@drawable/bg_pill_waiting"
-                    android:padding="10dp"
-                    android:text="Patungan BBM murni untuk meringankan ongkos rekan mahasiswa, bukan jasa transportasi umum berbayar. Dibayarkan langsung saat tiba di kampus."
-                    android:textColor="@color/on_secondary_container"
-                    android:textSize="11sp" />
-            </LinearLayout>
+ <TextView
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="12dp"
+ android:background="@drawable/bg_pill_waiting"
+ android:padding="10dp"
+ android:text="Patungan BBM murni untuk meringankan ongkos rekan mahasiswa, bukan jasa transportasi umum berbayar. Dibayarkan langsung saat tiba di kampus."
+ android:textColor="@color/on_secondary_container"
+ android:textSize="11sp" />
+ </LinearLayout>
 
-            <!-- Note for Driver -->
-            <LinearLayout
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
-                android:background="@drawable/bg_card_white"
-                android:orientation="vertical"
-                android:padding="16dp">
+ <!-- Note for Driver -->
+ <LinearLayout
+ android:layout_width="match_parent"
+ android:layout_height="wrap_content"
+ android:layout_marginTop="12dp"
+ android:background="@drawable/bg_card_white"
+ android:orientation="vertical"
+ android:padding="16dp">
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="Catatan untuk Pengemudi (Opsional)"
-                    android:textColor="@color/on_surface"
-                    android:textSize="14sp"
-                    android:textStyle="bold" />
+ <TextView
+ android:layout_width="wrap_content"
+ android:layout_height="wrap_content"
+ android:text="Catatan untuk Pengemudi (Opsional)"
+ android:textColor="@color/on_surface"
+ android:textSize="14sp"
+ android:textStyle="bold" />
 
-                <EditText
-                    android:layout_width="match_parent"
-                    android:layout_height="48dp"
-                    android:layout_marginTop="8dp"
-                    android:background="@drawable/bg_input"
-                    android:hint="Contoh: Pakai jaket kuning, bawa helm sendiri"
-                    android:paddingHorizontal="12dp"
-                    android:text="Bawa tas ransel ukuran sedang"
-                    android:textColor="@color/on_surface"
-                    android:textSize="13sp" />
-            </LinearLayout>
+ <EditText
+ android:layout_width="match_parent"
+ android:layout_height="48dp"
+ android:layout_marginTop="8dp"
+ android:background="@drawable/bg_input"
+ android:hint="Contoh: Pakai jaket kuning, bawa helm sendiri"
+ android:paddingHorizontal="12dp"
+ android:text="Bawa tas ransel ukuran sedang"
+ android:textColor="@color/on_surface"
+ android:textSize="13sp" />
+ </LinearLayout>
 
-            <!-- Primary CTA -->
-            <androidx.appcompat.widget.AppCompatButton
-                android:id="@+id/btnKirimPermintaan"
-                android:layout_width="match_parent"
-                android:layout_height="52dp"
-                android:layout_marginTop="18dp"
-                android:background="@drawable/bg_btn_primary"
-                android:text="Kirim Permintaan Tebengan"
-                android:textAllCaps="false"
-                android:textColor="@color/on_primary"
-                android:textSize="15sp"
-                android:textStyle="bold" />
-        </LinearLayout>
-    </ScrollView>
+ <!-- Primary CTA -->
+ <androidx.appcompat.widget.AppCompatButton
+ android:id="@+id/btnKirimPermintaan"
+ android:layout_width="match_parent"
+ android:layout_height="52dp"
+ android:layout_marginTop="18dp"
+ android:background="@drawable/bg_btn_primary"
+ android:text="Kirim Permintaan Tebengan"
+ android:textAllCaps="false"
+ android:textColor="@color/on_primary"
+ android:textSize="15sp"
+ android:textStyle="bold" />
+ </LinearLayout>
+ </ScrollView>
 </LinearLayout>
