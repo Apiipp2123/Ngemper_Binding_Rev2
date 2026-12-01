@@ -205,7 +205,7 @@
  android:background="@drawable/bg_pill_accepted"
  android:paddingHorizontal="8dp"
  android:paddingVertical="4dp"
- android:text="Sisa 3 Kursi"
+ android:text="Sisa 1 Kursi"
  android:textColor="@color/status_accepted_text"
  android:textSize="11sp"
  android:textStyle="bold" />
@@ -223,7 +223,7 @@
  <TextView
  android:layout_width="wrap_content"
  android:layout_height="wrap_content"
- android:text="Teknik Lingkungan '21 | Toyota Avanza Putih (L 1290 XY) | AC Dingin"
+ android:text="Teknik Lingkungan '21 | Honda PCX Putih (L 1290 XY) | Helm SNI"
  android:textColor="@color/on_surface_variant"
  android:textSize="12sp" />
 

@@ -13,22 +13,16 @@ class S19PermintaanMasukActivity : BaseNgemperActivity() {
         binding = ActivityS19PermintaanMasukBinding.inflate(layoutInflater)
         setContentView(binding.root)
         setupInsets(binding.main)
-        setupStackHeader(binding.headerStack, "Permintaan Masuk")
-        setupBottomNav(binding.bottomNav, R.id.navPesanan)
+        setupSimpleHeader(binding.headerSimple, isDriverMode = true)
+        setupBottomNav(binding.bottomNav, isDriverMode = true)
 
-        binding.btnKeKelolaTawaran.setOnClickListener {
-            startActivity(Intent(this, S18KelolaTawaranActivity::class.java))
+        binding.btnChatPenumpang.setOnClickListener {
+            startActivity(Intent(this, PesanChatActivity::class.java))
         }
-        binding.btnTerima1.setOnClickListener {
-            startActivity(Intent(this, S18KelolaTawaranActivity::class.java))
+        binding.btnBatalkanJemput.setOnClickListener {
+            startActivity(Intent(this, S16PembatalanPesananActivity::class.java))
         }
-        binding.btnTolak1.setOnClickListener {
-            startActivity(Intent(this, S08BerandaPengemudiActivity::class.java))
-        }
-        binding.btnTerima2.setOnClickListener {
-            startActivity(Intent(this, S18KelolaTawaranActivity::class.java))
-        }
-        binding.btnTolak2.setOnClickListener {
+        binding.btnSelesaiJemput.setOnClickListener {
             startActivity(Intent(this, S08BerandaPengemudiActivity::class.java))
         }
     }

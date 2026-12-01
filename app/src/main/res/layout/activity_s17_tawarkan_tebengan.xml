@@ -135,13 +135,6 @@
  android:textColor="@color/on_surface"
  android:textSize="13sp"
  android:textStyle="bold" />
-
- <RadioButton
- android:layout_width="match_parent"
- android:layout_height="wrap_content"
- android:text="Honda Brio Satya (L 1902 AB) | 3 Kursi Kosong"
- android:textColor="@color/on_surface"
- android:textSize="13sp" />
  </RadioGroup>
  </LinearLayout>
 

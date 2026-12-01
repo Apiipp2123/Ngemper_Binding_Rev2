@@ -1,130 +1,143 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="64dp"
+    android:layout_height="wrap_content"
     android:background="@color/surface_card"
     android:elevation="8dp"
-    android:gravity="center_vertical"
-    android:orientation="horizontal"
-    android:paddingHorizontal="4dp">
+    android:orientation="vertical">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/border_subtle" />
 
     <LinearLayout
-        android:id="@+id/navBeranda"
-        android:layout_width="0dp"
-        android:layout_height="match_parent"
-        android:layout_weight="1"
-        android:gravity="center"
-        android:orientation="vertical">
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp">
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="🏠"
-            android:textSize="18sp" />
+        <!-- Beranda -->
+        <LinearLayout
+            android:id="@+id/navBeranda"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
 
-        <TextView
-            android:id="@+id/tvNavBeranda"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Beranda"
-            android:textColor="@color/on_surface_variant"
-            android:textSize="11sp"
-            android:textStyle="bold" />
-    </LinearLayout>
+            <ImageView
+                android:id="@+id/ivNavBeranda"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="Beranda"
+                android:src="@drawable/ic_nav_home"
+                android:tint="@color/outline" />
 
-    <LinearLayout
-        android:id="@+id/navCari"
-        android:layout_width="0dp"
-        android:layout_height="match_parent"
-        android:layout_weight="1"
-        android:gravity="center"
-        android:orientation="vertical">
+            <TextView
+                android:id="@+id/tvNavBeranda"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="Beranda"
+                android:textColor="@color/outline"
+                android:textSize="12sp" />
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="🔍"
-            android:textSize="18sp" />
+            <View
+                android:id="@+id/indNavBeranda"
+                android:layout_width="22dp"
+                android:layout_height="3dp"
+                android:layout_marginTop="3dp"
+                android:background="@drawable/bg_pill_primary"
+                android:visibility="invisible" />
+        </LinearLayout>
 
-        <TextView
-            android:id="@+id/tvNavCari"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Cari"
-            android:textColor="@color/on_surface_variant"
-            android:textSize="11sp"
-            android:textStyle="bold" />
-    </LinearLayout>
+        <!-- Pesan Chat -->
+        <LinearLayout
+            android:id="@+id/navChat"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
 
-    <LinearLayout
-        android:id="@+id/navPesanan"
-        android:layout_width="0dp"
-        android:layout_height="match_parent"
-        android:layout_weight="1"
-        android:gravity="center"
-        android:orientation="vertical">
+            <FrameLayout
+                android:layout_width="34dp"
+                android:layout_height="26dp">
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="🧾"
-            android:textSize="18sp" />
+                <ImageView
+                    android:id="@+id/ivNavChat"
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:contentDescription="Pesan Chat"
+                    android:src="@drawable/ic_nav_chat"
+                    android:tint="@color/outline" />
 
-        <TextView
-            android:id="@+id/tvNavPesanan"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Pesanan"
-            android:textColor="@color/on_surface_variant"
-            android:textSize="11sp"
-            android:textStyle="bold" />
-    </LinearLayout>
+                <TextView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:layout_gravity="top|end"
+                    android:background="@drawable/bg_circle_primary"
+                    android:gravity="center"
+                    android:text="2"
+                    android:textColor="@color/on_primary"
+                    android:textSize="9sp"
+                    android:textStyle="bold" />
+            </FrameLayout>
 
-    <LinearLayout
-        android:id="@+id/navNotifikasi"
-        android:layout_width="0dp"
-        android:layout_height="match_parent"
-        android:layout_weight="1"
-        android:gravity="center"
-        android:orientation="vertical">
+            <TextView
+                android:id="@+id/tvNavChat"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:text="Pesan Chat"
+                android:textColor="@color/outline"
+                android:textSize="12sp" />
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="🔔"
-            android:textSize="18sp" />
+            <View
+                android:id="@+id/indNavChat"
+                android:layout_width="22dp"
+                android:layout_height="3dp"
+                android:layout_marginTop="3dp"
+                android:background="@drawable/bg_pill_primary"
+                android:visibility="invisible" />
+        </LinearLayout>
 
-        <TextView
-            android:id="@+id/tvNavNotifikasi"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Notifikasi"
-            android:textColor="@color/on_surface_variant"
-            android:textSize="11sp"
-            android:textStyle="bold" />
-    </LinearLayout>
+        <!-- Profil -->
+        <LinearLayout
+            android:id="@+id/navProfil"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
 
-    <LinearLayout
-        android:id="@+id/navProfil"
-        android:layout_width="0dp"
-        android:layout_height="match_parent"
-        android:layout_weight="1"
-        android:gravity="center"
-        android:orientation="vertical">
+            <ImageView
+                android:id="@+id/ivNavProfil"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="Profil"
+                android:src="@drawable/ic_nav_profile"
+                android:tint="@color/outline" />
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="👤"
-            android:textSize="18sp" />
+            <TextView
+                android:id="@+id/tvNavProfil"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="Profil"
+                android:textColor="@color/outline"
+                android:textSize="12sp" />
 
-        <TextView
-            android:id="@+id/tvNavProfil"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Profil"
-            android:textColor="@color/on_surface_variant"
-            android:textSize="11sp"
-            android:textStyle="bold" />
+            <View
+                android:id="@+id/indNavProfil"
+                android:layout_width="22dp"
+                android:layout_height="3dp"
+                android:layout_marginTop="3dp"
+                android:background="@drawable/bg_pill_primary"
+                android:visibility="invisible" />
+        </LinearLayout>
     </LinearLayout>
 </LinearLayout>

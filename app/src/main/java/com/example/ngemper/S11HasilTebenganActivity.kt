@@ -14,7 +14,7 @@ class S11HasilTebenganActivity : BaseNgemperActivity() {
         setContentView(binding.root)
         setupInsets(binding.main)
         setupStackHeader(binding.headerStack, "Hasil Tebengan")
-        setupBottomNav(binding.bottomNav, R.id.navCari)
+        setupBottomNav(binding.bottomNav)
 
         binding.btnUbahPencarian.setOnClickListener { finish() }
         binding.btnPilihRizky.setOnClickListener {

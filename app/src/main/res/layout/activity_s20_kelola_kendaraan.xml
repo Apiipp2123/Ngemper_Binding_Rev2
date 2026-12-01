@@ -130,7 +130,7 @@
  <TextView
  android:layout_width="wrap_content"
  android:layout_height="wrap_content"
- android:text="Tambah Kendaraan Baru (Mobil / Motor)"
+ android:text="Tambah Motor Baru"
  android:textColor="@color/primary_container"
  android:textSize="15sp"
  android:textStyle="bold" />
@@ -149,7 +149,7 @@
  android:layout_height="46dp"
  android:layout_marginTop="6dp"
  android:background="@drawable/bg_input"
- android:hint="Contoh: Honda Brio Satya"
+ android:hint="Contoh: Yamaha NMAX 155"
  android:paddingHorizontal="12dp"
  android:textColor="@color/on_surface"
  android:textSize="14sp" />
@@ -187,7 +187,7 @@
  android:layout_height="46dp"
  android:layout_marginTop="6dp"
  android:background="@drawable/bg_input"
- android:hint="1 - 4 kursi"
+ android:hint="1 kursi (boncengan)"
  android:inputType="number"
  android:paddingHorizontal="12dp"
  android:textColor="@color/on_surface"

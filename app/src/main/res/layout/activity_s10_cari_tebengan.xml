@@ -6,7 +6,7 @@
  android:background="@color/surface"
  android:orientation="vertical">
 
- <include android:id="@+id/headerTab" layout="@layout/layout_header_tab" />
+ <include android:id="@+id/headerSimple" layout="@layout/layout_header_simple" />
 
  <ScrollView
  android:layout_width="match_parent"
@@ -177,21 +177,10 @@
  <TextView
  android:layout_width="wrap_content"
  android:layout_height="wrap_content"
- android:layout_marginEnd="6dp"
  android:background="@drawable/bg_pill_neutral"
  android:paddingHorizontal="12dp"
  android:paddingVertical="6dp"
  android:text="Motor (1 Kursi)"
- android:textColor="@color/on_surface_variant"
- android:textSize="12sp" />
-
- <TextView
- android:layout_width="wrap_content"
- android:layout_height="wrap_content"
- android:background="@drawable/bg_pill_neutral"
- android:paddingHorizontal="12dp"
- android:paddingVertical="6dp"
- android:text="Mobil (Bersama)"
  android:textColor="@color/on_surface_variant"
  android:textSize="12sp" />
  </LinearLayout>

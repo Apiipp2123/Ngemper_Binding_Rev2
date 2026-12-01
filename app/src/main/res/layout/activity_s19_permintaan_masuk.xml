@@ -1,262 +1,236 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
- android:id="@+id/main"
- android:layout_width="match_parent"
- android:layout_height="match_parent"
- android:background="@color/surface"
- android:orientation="vertical">
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/surface"
+    android:orientation="vertical">
 
- <include android:id="@+id/headerStack" layout="@layout/layout_header_stack" />
+    <include android:id="@+id/headerSimple" layout="@layout/layout_header_simple" />
 
- <ScrollView
- android:layout_width="match_parent"
- android:layout_height="0dp"
- android:layout_weight="1"
- android:fillViewport="true">
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
 
- <LinearLayout
- android:layout_width="match_parent"
- android:layout_height="wrap_content"
- android:orientation="vertical"
- android:padding="16dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
 
- <!-- Header Count (S19) -->
- <LinearLayout
- android:layout_width="match_parent"
- android:layout_height="wrap_content"
- android:gravity="center_vertical"
- android:orientation="horizontal">
+            <!-- Live Map Navigation Area to Pickup Point -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="290dp"
+                android:background="@drawable/bg_hero_navy"
+                android:orientation="vertical"
+                android:padding="16dp">
 
- <TextView
- android:layout_width="wrap_content"
- android:layout_height="wrap_content"
- android:text="Permintaan Masuk"
- android:textColor="@color/on_surface"
- android:textSize="17sp"
- android:textStyle="bold" />
+                <!-- Top Navigation Banner -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card_white"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="12dp">
 
- <TextView
- android:layout_width="wrap_content"
- android:layout_height="wrap_content"
- android:layout_marginStart="8dp"
- android:background="@drawable/bg_pill_primary"
- android:paddingHorizontal="8dp"
- android:paddingVertical="3dp"
- android:text="2 Calon"
- android:textColor="@color/on_primary"
- android:textSize="11sp"
- android:textStyle="bold" />
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
 
- <View
- android:layout_width="0dp"
- android:layout_height="1dp"
- android:layout_weight="1" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="MENUJU TITIK PENJEMPUTAN"
+                            android:textColor="@color/status_active"
+                            android:textSize="10sp"
+                            android:textStyle="bold" />
 
- <TextView
- android:id="@+id/btnKeKelolaTawaran"
- android:layout_width="wrap_content"
- android:layout_height="wrap_content"
- android:text="Kelola Tawaran"
- android:textColor="@color/primary_container"
- android:textSize="12sp"
- android:textStyle="bold" />
- </LinearLayout>
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Alfamart Merr II (Jl. Dr. Ir. H. Soekarno)"
+                            android:textColor="@color/primary_container"
+                            android:textSize="14sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
 
- <!-- Request Card 1: Dinda Larasati -->
- <LinearLayout
- android:layout_width="match_parent"
- android:layout_height="wrap_content"
- android:layout_marginTop="12dp"
- android:background="@drawable/bg_card_white"
- android:orientation="vertical"
- android:padding="14dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_pill_active"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="5dp"
+                        android:text="4 Mnt"
+                        android:textColor="@color/status_active_text"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
 
- <LinearLayout
- android:layout_width="match_parent"
- android:layout_height="wrap_content"
- android:gravity="center_vertical"
- android:orientation="horizontal">
+                <!-- Map Route Visual Placeholder -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
 
- <TextView
- android:layout_width="0dp"
- android:layout_height="wrap_content"
- android:layout_weight="1"
- android:text="Masa Tunggu: 08:30"
- android:textColor="@color/status_waiting"
- android:textSize="11sp"
- android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_pill_gold"
+                        android:paddingHorizontal="14dp"
+                        android:paddingVertical="6dp"
+                        android:text="Rute Peta Aktif | Jarak 1.2 km"
+                        android:textColor="@color/on_secondary_container"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
 
- <TextView
- android:layout_width="wrap_content"
- android:layout_height="wrap_content"
- android:background="@drawable/bg_pill_gold"
- android:paddingHorizontal="8dp"
- android:paddingVertical="3dp"
- android:text="Terbaru"
- android:textColor="@color/on_secondary_container"
- android:textSize="10sp"
- android:textStyle="bold" />
- </LinearLayout>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:text="Posisi Pengemudi  ------>  Titik Jemput Penumpang"
+                        android:textColor="@color/inverse_on_surface"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
 
- <TextView
- android:layout_width="wrap_content"
- android:layout_height="wrap_content"
- android:layout_marginTop="10dp"
- android:text="Dinda Larasati | * 4.9 (18)"
- android:textColor="@color/on_surface"
- android:textSize="16sp"
- android:textStyle="bold" />
+                <!-- Bottom Map Pill -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_horizontal"
+                    android:background="@drawable/bg_pill_white"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="5dp"
+                    android:text="Tujuan Akhir: Gerbang Utama ITATS Sukolilo"
+                    android:textColor="@color/primary_container"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
 
- <TextView
- android:layout_width="wrap_content"
- android:layout_height="wrap_content"
- android:text="Teknik Sipil '23"
- android:textColor="@color/on_surface_variant"
- android:textSize="12sp" />
+            <!-- Passenger Info Sheet Card -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="@drawable/bg_card_white"
+                android:orientation="vertical"
+                android:padding="16dp">
 
- <LinearLayout
- android:layout_width="match_parent"
- android:layout_height="wrap_content"
- android:layout_marginTop="8dp"
- android:background="@drawable/bg_card_soft"
- android:orientation="vertical"
- android:padding="10dp">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
 
- <TextView
- android:layout_width="wrap_content"
- android:layout_height="wrap_content"
- android:text="Alfamart Merr II (+300m searah)"
- android:textColor="@color/on_surface"
- android:textSize="13sp"
- android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="44dp"
+                        android:layout_height="44dp"
+                        android:background="@drawable/bg_circle_primary"
+                        android:gravity="center"
+                        android:text="DL"
+                        android:textColor="@color/on_primary"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
 
- <TextView
- android:layout_width="wrap_content"
- android:layout_height="wrap_content"
- android:layout_marginTop="4dp"
- android:text="&quot;Sudah bawa helm SNI sendiri mas&quot;"
- android:textColor="@color/on_surface_variant"
- android:textSize="12sp" />
- </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="12dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
 
- <LinearLayout
- android:layout_width="match_parent"
- android:layout_height="wrap_content"
- android:layout_marginTop="12dp"
- android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Dinda Larasati"
+                            android:textColor="@color/on_surface"
+                            android:textSize="16sp"
+                            android:textStyle="bold" />
 
- <androidx.appcompat.widget.AppCompatButton
- android:id="@+id/btnTolak1"
- android:layout_width="0dp"
- android:layout_height="46dp"
- android:layout_marginEnd="6dp"
- android:layout_weight="1"
- android:background="@drawable/bg_card_container"
- android:text="Tolak"
- android:textAllCaps="false"
- android:textColor="@color/on_surface"
- android:textSize="13sp"
- android:textStyle="bold" />
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Teknik Sipil '23 | Rating 4.9"
+                            android:textColor="@color/on_surface_variant"
+                            android:textSize="12sp" />
+                    </LinearLayout>
 
- <androidx.appcompat.widget.AppCompatButton
- android:id="@+id/btnTerima1"
- android:layout_width="0dp"
- android:layout_height="46dp"
- android:layout_marginStart="6dp"
- android:layout_weight="1.4"
- android:background="@drawable/bg_btn_primary"
- android:text="Terima Tebengan"
- android:textAllCaps="false"
- android:textColor="@color/on_primary"
- android:textSize="13sp"
- android:textStyle="bold" />
- </LinearLayout>
- </LinearLayout>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Rp 5.000"
+                        android:textColor="@color/primary_container"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
 
- <!-- Request Card 2: Budi Prasetyo -->
- <LinearLayout
- android:layout_width="match_parent"
- android:layout_height="wrap_content"
- android:layout_marginTop="12dp"
- android:background="@drawable/bg_card_white"
- android:orientation="vertical"
- android:padding="14dp">
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/bg_card_soft"
+                    android:padding="10dp"
+                    android:text="Catatan Penumpang: &quot;Sudah bawa helm SNI sendiri mas, nunggu depan teras Alfamart.&quot;"
+                    android:textColor="@color/on_surface_variant"
+                    android:textSize="12sp" />
 
- <TextView
- android:layout_width="wrap_content"
- android:layout_height="wrap_content"
- android:text="Budi Prasetyo | * 4.8 (31)"
- android:textColor="@color/on_surface"
- android:textSize="16sp"
- android:textStyle="bold" />
+                <!-- Actions: Chat & Batalkan -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal">
 
- <TextView
- android:layout_width="wrap_content"
- android:layout_height="wrap_content"
- android:text="Teknik Mesin '21"
- android:textColor="@color/on_surface_variant"
- android:textSize="12sp" />
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btnBatalkanJemput"
+                        android:layout_width="0dp"
+                        android:layout_height="46dp"
+                        android:layout_marginEnd="6dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_btn_danger_soft"
+                        android:text="Batalkan"
+                        android:textAllCaps="false"
+                        android:textColor="@color/error"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
 
- <LinearLayout
- android:layout_width="match_parent"
- android:layout_height="wrap_content"
- android:layout_marginTop="8dp"
- android:background="@drawable/bg_card_soft"
- android:orientation="vertical"
- android:padding="10dp">
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/btnChatPenumpang"
+                        android:layout_width="0dp"
+                        android:layout_height="46dp"
+                        android:layout_marginStart="6dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_card_container"
+                        android:text="Chat Penumpang"
+                        android:textAllCaps="false"
+                        android:textColor="@color/primary_container"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
 
- <TextView
- android:layout_width="wrap_content"
- android:layout_height="wrap_content"
- android:text="Jl. Raya Manyar (Depan Halte Bus Trans Jatim)"
- android:textColor="@color/on_surface"
- android:textSize="13sp"
- android:textStyle="bold" />
+                <!-- Primary Action: Sudah Dijemput / Selesai -->
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnSelesaiJemput"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/bg_btn_success"
+                    android:text="Penumpang Sudah Naik / Selesai"
+                    android:textAllCaps="false"
+                    android:textColor="@color/on_primary"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
 
- <TextView
- android:layout_width="wrap_content"
- android:layout_height="wrap_content"
- android:layout_marginTop="4dp"
- android:text="&quot;Nunggu di depan halte pas ya mas&quot;"
- android:textColor="@color/on_surface_variant"
- android:textSize="12sp" />
- </LinearLayout>
-
- <LinearLayout
- android:layout_width="match_parent"
- android:layout_height="wrap_content"
- android:layout_marginTop="12dp"
- android:orientation="horizontal">
-
- <androidx.appcompat.widget.AppCompatButton
- android:id="@+id/btnTolak2"
- android:layout_width="0dp"
- android:layout_height="46dp"
- android:layout_marginEnd="6dp"
- android:layout_weight="1"
- android:background="@drawable/bg_card_container"
- android:text="Tolak"
- android:textAllCaps="false"
- android:textColor="@color/on_surface"
- android:textSize="13sp"
- android:textStyle="bold" />
-
- <androidx.appcompat.widget.AppCompatButton
- android:id="@+id/btnTerima2"
- android:layout_width="0dp"
- android:layout_height="46dp"
- android:layout_marginStart="6dp"
- android:layout_weight="1.4"
- android:background="@drawable/bg_btn_primary"
- android:text="Terima Tebengan"
- android:textAllCaps="false"
- android:textColor="@color/on_primary"
- android:textSize="13sp"
- android:textStyle="bold" />
- </LinearLayout>
- </LinearLayout>
- </LinearLayout>
- </ScrollView>
-
- <include android:id="@+id/bottomNav" layout="@layout/layout_bottom_nav" />
+    <include android:id="@+id/bottomNav" layout="@layout/layout_bottom_nav" />
 </LinearLayout>

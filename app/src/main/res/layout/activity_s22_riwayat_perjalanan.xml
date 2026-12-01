@@ -6,7 +6,7 @@
  android:background="@color/surface"
  android:orientation="vertical">
 
- <include android:id="@+id/headerTab" layout="@layout/layout_header_tab" />
+ <include android:id="@+id/headerSimple" layout="@layout/layout_header_simple" />
 
  <ScrollView
  android:layout_width="match_parent"

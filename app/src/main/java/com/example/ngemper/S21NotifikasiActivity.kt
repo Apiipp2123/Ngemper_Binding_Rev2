@@ -13,8 +13,8 @@ class S21NotifikasiActivity : BaseNgemperActivity() {
         binding = ActivityS21NotifikasiBinding.inflate(layoutInflater)
         setContentView(binding.root)
         setupInsets(binding.main)
-        setupTabHeader(binding.headerTab, isDriverMode = false)
-        setupBottomNav(binding.bottomNav, R.id.navNotifikasi)
+        setupSimpleHeader(binding.headerSimple)
+        setupBottomNav(binding.bottomNav)
 
         binding.cardNotifDiterima.setOnClickListener {
             startActivity(Intent(this, S15StatusPesananActivity::class.java))

@@ -13,7 +13,7 @@ class S23ProfilMahasiswaActivity : BaseNgemperActivity() {
         binding = ActivityS23ProfilMahasiswaBinding.inflate(layoutInflater)
         setContentView(binding.root)
         setupInsets(binding.main)
-        setupTabHeader(binding.headerTab, isDriverMode = false)
+        setupSimpleHeader(binding.headerSimple)
         setupBottomNav(binding.bottomNav, R.id.navProfil)
 
         binding.btnLihatKtm.setOnClickListener {
@@ -21,15 +21,6 @@ class S23ProfilMahasiswaActivity : BaseNgemperActivity() {
         }
         binding.cardMenuKendaraan.setOnClickListener {
             startActivity(Intent(this, S20KelolaKendaraanActivity::class.java))
-        }
-        binding.menuKeamanan.setOnClickListener {
-            startActivity(Intent(this, S03VerifikasiOtpActivity::class.java))
-        }
-        binding.menuRiwayat.setOnClickListener {
-            startActivity(Intent(this, S22RiwayatPerjalananActivity::class.java))
-        }
-        binding.menuBantuanOffline.setOnClickListener {
-            startActivity(Intent(this, S24KesalahanOfflineActivity::class.java))
         }
         binding.btnKeluarAkun.setOnClickListener {
             startActivity(Intent(this, S01OnboardingActivity::class.java))

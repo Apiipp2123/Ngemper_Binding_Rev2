@@ -45,6 +45,7 @@
         <activity android:name=".S22RiwayatPerjalananActivity" android:exported="false" />
         <activity android:name=".S23ProfilMahasiswaActivity" android:exported="false" />
         <activity android:name=".S24KesalahanOfflineActivity" android:exported="false" />
+        <activity android:name=".PesanChatActivity" android:exported="false" />
     </application>
 
 </manifest>

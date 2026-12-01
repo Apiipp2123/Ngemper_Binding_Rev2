@@ -13,8 +13,8 @@ class S22RiwayatPerjalananActivity : BaseNgemperActivity() {
         binding = ActivityS22RiwayatPerjalananBinding.inflate(layoutInflater)
         setContentView(binding.root)
         setupInsets(binding.main)
-        setupTabHeader(binding.headerTab, isDriverMode = false)
-        setupBottomNav(binding.bottomNav, R.id.navPesanan)
+        setupSimpleHeader(binding.headerSimple)
+        setupBottomNav(binding.bottomNav)
 
         binding.btnTabAktif.setOnClickListener {
             startActivity(Intent(this, S14PesananSayaActivity::class.java))

@@ -13,8 +13,8 @@ class S10CariTebenganActivity : BaseNgemperActivity() {
         binding = ActivityS10CariTebenganBinding.inflate(layoutInflater)
         setContentView(binding.root)
         setupInsets(binding.main)
-        setupTabHeader(binding.headerTab, isDriverMode = false)
-        setupBottomNav(binding.bottomNav, R.id.navCari)
+        setupSimpleHeader(binding.headerSimple)
+        setupBottomNav(binding.bottomNav)
 
         binding.btnPilihTitikJemput.setOnClickListener {
             startActivity(Intent(this, S09PilihLokasiPetaActivity::class.java))

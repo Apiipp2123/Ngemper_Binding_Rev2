@@ -470,7 +470,7 @@
  android:background="@drawable/bg_pill_accepted"
  android:paddingHorizontal="8dp"
  android:paddingVertical="3dp"
- android:text="Mobil (AC) | 07:30 WIB"
+ android:text="Motor | 07:30 WIB"
  android:textColor="@color/status_accepted_text"
  android:textSize="11sp"
  android:textStyle="bold" />
@@ -486,7 +486,7 @@
  android:background="@drawable/bg_pill_waiting"
  android:paddingHorizontal="8dp"
  android:paddingVertical="3dp"
- android:text="Sisa 2 Kursi"
+ android:text="Sisa 1 Kursi"
  android:textColor="@color/status_waiting_text"
  android:textSize="11sp"
  android:textStyle="bold" />
@@ -516,7 +516,7 @@
  <TextView
  android:layout_width="wrap_content"
  android:layout_height="wrap_content"
- android:text="Arsitektur '20 | Avanza Putih"
+ android:text="Arsitektur '20 | Honda Scoopy Putih"
  android:textColor="@color/on_surface_variant"
  android:textSize="12sp" />
  </LinearLayout>

@@ -42,7 +42,7 @@
                     android:background="@drawable/bg_pill_accepted"
                     android:paddingHorizontal="6dp"
                     android:paddingVertical="2dp"
-                    android:text="✓ ITATS"
+                    android:text="ITATS"
                     android:textColor="@color/status_accepted_text"
                     android:textSize="10sp"
                     android:textStyle="bold" />
@@ -56,16 +56,57 @@
                 android:textSize="11sp" />
         </LinearLayout>
 
-        <TextView
-            android:id="@+id/btnHeaderProfile"
-            android:layout_width="36dp"
-            android:layout_height="36dp"
-            android:background="@drawable/bg_circle_primary"
-            android:gravity="center"
-            android:text="MA"
-            android:textColor="@color/on_primary"
-            android:textSize="12sp"
-            android:textStyle="bold" />
+        <!-- Pojok Kanan Atas: Cari (Penumpang), Pesanan, Notifikasi -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/btnTopCari"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/bg_circle_soft"
+                android:contentDescription="Cari Tebengan"
+                android:padding="8dp"
+                android:src="@drawable/ic_nav_search"
+                android:tint="@color/primary_container" />
+
+            <ImageView
+                android:id="@+id/btnTopPesanan"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/bg_circle_soft"
+                android:contentDescription="Pesanan"
+                android:padding="8dp"
+                android:src="@drawable/ic_nav_order"
+                android:tint="@color/primary_container" />
+
+            <FrameLayout
+                android:id="@+id/btnTopNotifikasi"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:background="@drawable/bg_circle_soft">
+
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="Notifikasi"
+                    android:src="@drawable/ic_nav_notif"
+                    android:tint="@color/primary_container" />
+
+                <View
+                    android:layout_width="8dp"
+                    android:layout_height="8dp"
+                    android:layout_gravity="top|end"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/bg_btn_danger" />
+            </FrameLayout>
+        </LinearLayout>
     </LinearLayout>
 
     <!-- Role Toggle: Penumpang / Pengemudi -->

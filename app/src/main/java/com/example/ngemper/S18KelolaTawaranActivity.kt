@@ -13,16 +13,13 @@ class S18KelolaTawaranActivity : BaseNgemperActivity() {
         binding = ActivityS18KelolaTawaranBinding.inflate(layoutInflater)
         setContentView(binding.root)
         setupInsets(binding.main)
-        setupTabHeader(binding.headerTab, isDriverMode = true)
-        setupBottomNav(binding.bottomNav, R.id.navPesanan)
+        setupSimpleHeader(binding.headerSimple, isDriverMode = true)
+        setupBottomNav(binding.bottomNav, isDriverMode = true)
 
-        binding.btnLihatPermintaanMasuk.setOnClickListener {
+        binding.btnLihatPetaJemput.setOnClickListener {
             startActivity(Intent(this, S19PermintaanMasukActivity::class.java))
         }
-        binding.btnUbahRuteJam.setOnClickListener {
-            startActivity(Intent(this, S17TawarkanTebenganActivity::class.java))
-        }
-        binding.btnBatalkanHariIni.setOnClickListener {
+        binding.btnBatalkanTawaran.setOnClickListener {
             startActivity(Intent(this, S16PembatalanPesananActivity::class.java))
         }
     }
